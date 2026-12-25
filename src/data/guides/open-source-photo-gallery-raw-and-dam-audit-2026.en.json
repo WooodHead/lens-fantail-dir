@@ -1,0 +1,294 @@
+{
+  "slug": "open-source-photo-gallery-raw-and-dam-audit-2026",
+  "title": "2026 Open-Source Photo Gallery, RAW & DAM License Audit",
+  "subtitle": "Complete SPDX license, GitHub star, and maintenance audit of 21 photography repositories: 15 active clean-SPDX projects inside the 172 LensFantail catalog (272,308 stars), 2 media-skipped active repositories (7,447 stars), and 4 excluded repositories (59,829 stars).",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing and open-source licensing reference only; NOT legal advice, copyright or model-release legal advice, sales-tax filing advice, drone/FAA compliance certification, or cloud-backup SLA guarantees. Open-source license notes below summarize common practical differences between SPDX tags for studio planning only and do not substitute for review by a qualified attorney. Star counts, SPDX tags, archived flags, and pushed dates reflect the verified 2026-12-25 GitHub snapshot.",
+  "sections": [
+    {
+      "heading": "Audit Scope & Directory Inclusion Rules",
+      "paragraphs": [
+        "Commercial photography studios and SaaS builders frequently look to open-source photo galleries, RAW processors, and image-delivery servers to cut recurring SaaS bills or embed media features inside client portals. Yet raw GitHub star counts hide two operational traps: unmaintained archived codebases and ambiguous license declarations flagged by GitHub as NOASSERTION.",
+        "This audit reviews all 21 photography, RAW processing, image-proxy, and self-hosted DAM repositories evaluated for the LensFantail 2026 catalog (339,584 combined GitHub stars). To earn a live card inside the 172-platform directory, a repository had to pass three strict checks: active (archived: false), clean standard SPDX license metadata (no NOASSERTION ambiguity), and successfully verified local logo/preview media.",
+        "Across those 21 repositories, exactly 15 passed every check and appear inside the 172 catalog, totaling 272,308 GitHub stars. Two additional active clean-SPDX projects—photoview/photoview (6,584 stars, AGPL-3.0) and thumbsup/thumbsup (863 stars, MIT)—passed license and activity screening but were held out of the 172 directory cards solely because automated logo PNG capture was missing. Four remaining repositories totaling 59,829 stars were deliberately excluded for either NOASSERTION licensing or archived status."
+      ],
+      "bullets": [
+        "15 cataloged active clean-SPDX repositories: 272,308 stars (8 in dam-selfhosted, 5 in ai-culling-editing, 2 in portfolio-print).",
+        "2 media-skipped active clean-SPDX repositories: 7,447 stars (excluded from directory cards only due to missing logo PNG).",
+        "4 excluded repositories: 59,829 stars (3 flagged NOASSERTION for ambiguous license metadata; 1 archived in 2019).",
+        "All 15 cataloged repos count toward the 46 modeled entries in the 172-platform LensFantail catalog alongside 23 commercial and 8 freemium USD rate cards."
+      ]
+    },
+    {
+      "heading": "All 15 Active Clean-SPDX Repositories Inside the 172 Catalog (272,308 Stars)",
+      "paragraphs": [
+        "Self-hosted photo management dominates developer attention in this dataset. Eight of the 15 cataloged repositories belong to dam-selfhosted and account for 191,002 stars—70.1 percent of the cataloged open-source total. immich-app/immich alone holds 124,003 stars (45.5 percent of the 272,308 total), followed by ente/ente at 31,331 stars and mickael-kerjean/filestash at 14,992 stars. All three ship under AGPL-3.0 and received active pushes between 2026-12-22 and 2026-12-25.",
+        "The ai-culling-editing category contributes 5 repositories totaling 63,945 stars (23.5 percent), covering desktop RAW conversion (darktable-org/darktable, RawTherapee/RawTherapee), vector/raster graphics editing (GraphiteEditor/Graphite), high-speed image processing libraries (libvips/libvips), and metadata inspection (exiftool/exiftool). Two portfolio-print infrastructure projects—imgproxy/imgproxy (Apache-2.0, 11,268 stars) and h2non/imaginary (MIT, 6,093 stars)—add the remaining 17,361 stars (6.4 percent).",
+        "Maintenance velocity is strong across the board: 12 of the 15 repositories saw code pushes in December 2026, RawTherapee pushed on 2026-11-29, Webreaper/Damselfly pushed on 2026-09-29, and h2non/imaginary was last pushed on 2025-11-08 (still unarchived). The table below lists every single one of the 15 cataloged repositories in descending order of GitHub stars."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Catalog ID & Category",
+          "Stars",
+          "SPDX License",
+          "Last Pushed",
+          "Status"
+        ],
+        "rows": [
+          ["immich-app/immich", "immich-oss (dam-selfhosted)", "124,003", "AGPL-3.0", "2026-12-25", "Active"],
+          ["ente/ente", "ente-oss (dam-selfhosted)", "31,331", "AGPL-3.0", "2026-12-25", "Active"],
+          ["GraphiteEditor/Graphite", "graphite-oss (ai-culling-editing)", "28,372", "Apache-2.0", "2026-12-25", "Active"],
+          ["mickael-kerjean/filestash", "filestash-oss (dam-selfhosted)", "14,992", "AGPL-3.0", "2026-12-22", "Active"],
+          ["darktable-org/darktable", "darktable-oss (ai-culling-editing)", "13,828", "GPL-3.0", "2026-12-25", "Active"],
+          ["libvips/libvips", "libvips-oss (ai-culling-editing)", "11,916", "LGPL-2.1", "2026-12-23", "Active"],
+          ["imgproxy/imgproxy", "imgproxy-oss (portfolio-print)", "11,268", "Apache-2.0", "2026-12-25", "Active"],
+          ["LibrePhotos/librephotos", "librephotos-oss (dam-selfhosted)", "8,253", "MIT", "2026-12-25", "Active"],
+          ["h2non/imaginary", "imaginary-oss (portfolio-print)", "6,093", "MIT", "2025-11-08", "Active"],
+          ["exiftool/exiftool", "exiftool-oss (ai-culling-editing)", "5,474", "GPL-3.0", "2026-12-24", "Active"],
+          ["RawTherapee/RawTherapee", "rawtherapee-oss (ai-culling-editing)", "4,355", "GPL-3.0", "2026-11-29", "Active"],
+          ["LycheeOrg/Lychee", "lychee-oss (dam-selfhosted)", "4,347", "MIT", "2026-12-25", "Active"],
+          ["Piwigo/Piwigo", "piwigo-oss (dam-selfhosted)", "3,901", "GPL-2.0", "2026-12-24", "Active"],
+          ["bpatrik/pigallery2", "pigallery2-oss (dam-selfhosted)", "2,372", "MIT", "2026-12-23", "Active"],
+          ["Webreaper/Damselfly", "damselfly-oss (dam-selfhosted)", "1,803", "GPL-3.0", "2026-09-29", "Active"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Distribution Across the 15 Cataloged Repositories",
+      "paragraphs": [
+        "Grouping those 272,308 stars by SPDX license shows how strongly modern self-hosted photo software leans toward network copyleft. Just three AGPL-3.0 projects—Immich, Ente, and Filestash—capture 170,326 stars, or 62.5 percent of all stars inside the cataloged open-source tier. Permissive licenses (Apache-2.0 plus MIT) cover 6 repositories totaling 60,705 stars (22.3 percent), led by GraphiteEditor/Graphite, imgproxy/imgproxy, and LibrePhotos/librephotos.",
+        "Weak copyleft (LGPL-2.1) appears once via libvips/libvips (11,916 stars, 4.4 percent), while classic strong copyleft covers 5 projects: 4 under GPL-3.0 (25,460 stars, 9.3 percent) and 1 under GPL-2.0 (Piwigo/Piwigo, 3,901 stars, 1.4 percent). Category balance reinforces this split: every desktop RAW processor in the catalog uses GPL-3.0, whereas every image-resizing proxy (imgproxy, imaginary) carries a permissive Apache-2.0 or MIT license suited for embedding inside commercial web apps."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License Family",
+          "License Tag",
+          "Catalog Repos",
+          "Combined Stars",
+          "Share of 272,308 Stars",
+          "Representative Projects"
+        ],
+        "rows": [
+          ["Network Copyleft", "AGPL-3.0", "3", "170,326", "62.5%", "immich, ente, filestash"],
+          ["Permissive", "Apache-2.0", "2", "39,640", "14.6%", "Graphite, imgproxy"],
+          ["Strong Copyleft", "GPL-3.0", "4", "25,460", "9.3%", "darktable, exiftool, RawTherapee, Damselfly"],
+          ["Permissive", "MIT", "4", "21,065", "7.7%", "librephotos, imaginary, Lychee, pigallery2"],
+          ["Weak Copyleft", "LGPL-2.1", "1", "11,916", "4.4%", "libvips"],
+          ["Strong Copyleft", "GPL-2.0", "1", "3,901", "1.4%", "Piwigo"]
+        ]
+      }
+    },
+    {
+      "heading": "2 Media-Skipped Active Clean-SPDX Repositories (Excluded Only for Missing Logo)",
+      "paragraphs": [
+        "Directory quality control can sometimes exclude healthy open-source projects for purely visual reasons. Two active, unarchived repositories passed every clean-SPDX license check and showed maintenance commits in 2026, yet do not appear as cards inside the 172 LensFantail directory solely because automated logo PNG capture could not fetch an image file.",
+        "Documenting them separately keeps the audit honest: photoview/photoview (6,584 stars, AGPL-3.0, pushed 2026-12-24) is an active self-hosted gallery platform, while thumbsup/thumbsup (863 stars, MIT, pushed 2026-02-28) offers a lightweight permissive static gallery generator. Combined, they add 7,447 verified active stars outside the 172 directory cards."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Stars",
+          "SPDX License",
+          "Last Pushed",
+          "Archived",
+          "Reason Absent from 172 Cards"
+        ],
+        "rows": [
+          [
+            "photoview/photoview",
+            "6,584",
+            "AGPL-3.0",
+            "2026-12-24",
+            "false",
+            "No logo PNG fetched (active, clean SPDX)"
+          ],
+          [
+            "thumbsup/thumbsup",
+            "863",
+            "MIT",
+            "2026-02-28",
+            "false",
+            "No logo PNG fetched (active, clean SPDX)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Neither project failed a licensing or maintenance audit—their omission is strictly a local asset-fetch gap.",
+        "Studio teams comfortable with AGPL-3.0 self-hosting or MIT static gallery builds can still evaluate both repos directly on GitHub."
+      ]
+    },
+    {
+      "heading": "4 Excluded Repositories: Ambiguous Licenses (NOASSERTION) and Archived Status",
+      "paragraphs": [
+        "Four high-profile repositories totaling 59,829 GitHub stars failed the clean-SPDX or active-status filter and were intentionally kept out of the 172 catalog. Three carry GitHub's NOASSERTION license label—meaning automated SPDX detection could not confirm one single standard open-source license without manual reading of custom, dual, or composite license terms. The fourth repository is cleanly tagged GPL-2.0 but was officially archived on GitHub with its last push on 2019-12-21.",
+        "Important nuance for photographers: NOASSERTION does NOT automatically mean a project is proprietary, illegal, or abandoned. Both photoprism/photoprism (40,570 stars, pushed 2026-12-25) and ImageMagick/ImageMagick (18,154 stars, pushed 2026-12-25) received active commits on the day of this audit, and photostructure/photostructure-for-servers (292 stars) pushed on 2026-12-15. However, custom terms, mixed components, or non-standard notices force commercial teams to read the repository's full LICENSE file (and ask legal counsel when shipping products) rather than trusting an automated badge. Likewise, KDE/digikam's GitHub mirror listed here (813 stars, GPL-2.0) is archived and untouched since December 2019, so teams should never assume this specific archived mirror reflects current upstream activity."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Stars",
+          "GitHub License Tag",
+          "Archived",
+          "Last Pushed",
+          "Exclusion Trigger"
+        ],
+        "rows": [
+          [
+            "photoprism/photoprism",
+            "40,570",
+            "NOASSERTION",
+            "false",
+            "2026-12-25",
+            "Ambiguous license metadata (manual legal review required)"
+          ],
+          [
+            "ImageMagick/ImageMagick",
+            "18,154",
+            "NOASSERTION",
+            "false",
+            "2026-12-25",
+            "Ambiguous license metadata (manual review required)"
+          ],
+          [
+            "KDE/digikam",
+            "813",
+            "GPL-2.0",
+            "true",
+            "2019-12-21",
+            "Archived GitHub repository (last push 2019)"
+          ],
+          [
+            "photostructure/photostructure-for-servers",
+            "292",
+            "NOASSERTION",
+            "false",
+            "2026-12-15",
+            "Ambiguous license metadata (manual review required)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Practical Commercial Licensing Implications: MIT/Apache-2.0/LGPL-2.1 vs GPL vs AGPL-3.0",
+      "paragraphs": [
+        "Important notice: this section is informational reference only and NOT legal advice. Open-source licensing affects commercial studios and software developers very differently depending on whether you simply run an app internally for your own photo archive, distribute desktop tools to customers, or modify and host a web gallery service for paying clients.",
+        "Permissive licenses—MIT (LibrePhotos, imaginary, Lychee, pigallery2, thumbsup) and Apache-2.0 (Graphite, imgproxy)—typically allow commercial internal use, modification, redistribution, and inclusion inside closed-source SaaS products with minimal obligations (generally retaining copyright/license notices and, under Apache-2.0, stating changes and honoring its express patent/notice clauses). Weak copyleft LGPL-2.1 (libvips) generally permits linking from proprietary applications so long as the library itself can be replaced or relinked and modifications to libvips itself are shared under LGPL-2.1—making libvips a staple inside closed-source photo servers.",
+        "Strong copyleft GPL-2.0 (Piwigo) and GPL-3.0 (darktable, exiftool, RawTherapee, Damselfly) do not stop photographers from using the software commercially to edit paid client shoots. Instead, their copyleft duties generally trigger when you distribute binaries or modified versions to others: derivative works distributed externally typically must carry the matching GPL license and provide corresponding source code. Network-hosted SaaS modifications historically did not trigger classic GPL-2.0/GPL-3.0 distribution clauses in the same way they trigger AGPL-3.0.",
+        "Network copyleft AGPL-3.0 (immich, ente, filestash, photoview) closes that hosted-SaaS gap. Running an unmodified AGPL-3.0 photo app privately inside your own studio for internal backup generally does not force you to release private client photos or studio business records. However, if you modify the AGPL-3.0 software and make that modified version available to clients or the public over a network—such as launching a rebranded commercial gallery SaaS—AGPL-3.0 generally requires offering the corresponding source code of your modified version to those remote users under AGPL-3.0 (unless the upstream project grants a separate commercial license). Always confirm obligations with a qualified attorney before building a commercial product on top of GPL, LGPL, AGPL, or NOASSERTION repositories."
+      ],
+      "table": {
+        "headers": [
+          "License Group",
+          "Cataloged & Audited Repos",
+          "Internal Studio Use (Unmodified)",
+          "Embed in Closed-Source SaaS / Product",
+          "Modified Hosted Web Service Trigger"
+        ],
+        "rows": [
+          [
+            "Permissive (MIT, Apache-2.0)",
+            "Graphite, imgproxy, LibrePhotos, imaginary, Lychee, pigallery2 (plus thumbsup*)",
+            "Generally allowed; keep license notices",
+            "Generally allowed; keep notices (Apache-2.0 adds change notice)",
+            "No source-disclosure mandate for your proprietary wrapper"
+          ],
+          [
+            "Weak Copyleft (LGPL-2.1)",
+            "libvips",
+            "Generally allowed",
+            "Generally allowed via dynamic linking / replaceable library",
+            "Changes to libvips itself typically remain LGPL-2.1"
+          ],
+          [
+            "Strong Copyleft (GPL-2.0, GPL-3.0)",
+            "darktable, exiftool, RawTherapee, Damselfly, Piwigo",
+            "Generally allowed for paid client work",
+            "Distributing modified/linked software triggers GPL source duties",
+            "Usually tied to distribution rather than mere network access; verify edge cases"
+          ],
+          [
+            "Network Copyleft (AGPL-3.0)",
+            "immich, ente, filestash (plus photoview*)",
+            "Generally allowed privately without disclosing photos",
+            "High friction for proprietary forks without commercial dual license",
+            "Modifying & serving over a network generally triggers source offer to users"
+          ],
+          [
+            "NOASSERTION (Excluded)",
+            "photoprism, ImageMagick, photostructure-for-servers",
+            "Read vendor LICENSE file before deployment",
+            "Do not assume permissive rights from GitHub badges",
+            "Obtain manual legal review before commercial hosting"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Choosing Between Self-Hosted Open Source and Paid Cloud Storage",
+      "paragraphs": [
+        "Open-source software removes per-seat or per-gallery SaaS subscription fees, yet it does not make storage, backups, electricity, uptime monitoring, or client support free. A practical studio hybrid pairs verified open-source tools where they shine with low-cost cloud object storage (see Guide 3 for Backblaze B2 at $6.95/TB/mo and Wasabi at $7.99/TB/mo).",
+        "For desktop RAW editing and culling, darktable (GPL-3.0, 13,828 stars), RawTherapee (GPL-3.0, 4,355 stars), and exiftool (GPL-3.0, 5,474 stars) replace heavy monthly editor bundles with mature, actively pushed tools. For web developers building a custom client gallery or print storefront, combining imgproxy (Apache-2.0, 11,268 stars) or libvips (LGPL-2.1, 11,916 stars) with Backblaze B2 or Wasabi object storage yields fast responsive thumbnails without strong copyleft friction on your billing portal.",
+        "For internal studio asset browsing and family/studio mobile backup, immich (AGPL-3.0, 124,003 stars), ente (AGPL-3.0, 31,331 stars), Lychee (MIT, 4,347 stars), Piwigo (GPL-2.0, 3,901 stars), and pigallery2 (MIT, 2,372 stars) cover distinct footprints—from heavy ML search stacks to lightweight folder-first galleries. Match the repository's maintenance activity, backup export format, and license obligations before entrusting irreplaceable paid client shoots to any self-hosted server."
+      ],
+      "bullets": [
+        "Always keep encrypted off-site backups (such as Backblaze B2 or Wasabi) separate from your self-hosted gallery container—self-hosted software is NOT a backup SLA.",
+        "Check last-pushed dates before standardizing a workflow: 12 of the 15 cataloged repos pushed in December 2026, while h2non/imaginary last pushed on 2025-11-08.",
+        "Never treat NOASSERTION as an automatic ban for personal curiosity, but always keep it separated from clean-SPDX commercial comparisons until manual license review is complete."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the catalog count 15 open-source repositories totaling 272,308 stars instead of 17 or 21?",
+      "a": "LensFantail applied three strict gates across the 21 evaluated GitHub repositories (339,584 total stars): active (not archived), clean standard SPDX license metadata (no NOASSERTION), and verified local logo PNG media. Four repositories (59,829 stars) failed license clarity or archived status, and two active clean-SPDX repositories—photoview/photoview (6,584 stars) and thumbsup/thumbsup (863 stars)—lacked a fetched logo PNG. The remaining 15 passed all checks and sum to exactly 272,308 stars."
+    },
+    {
+      "q": "Can a wedding or commercial photographer legally use darktable, RawTherapee, or exiftool for paid client jobs?",
+      "a": "This is informational reference only, not legal advice. Under GPL-3.0, copyleft obligations generally apply when redistributing the software or modified versions of it—not when a photographer uses the application internally to process and deliver JPEG/TIFF client photos. Your photographs remain your work product rather than source code modifications."
+    },
+    {
+      "q": "Does using Immich or Ente (AGPL-3.0) inside my studio force me to open-source my client photos?",
+      "a": "As general licensing information (not legal advice), AGPL-3.0 applies to the software's source code when you modify and distribute or expose that modified software over a network—it does not turn private client photographs stored in the database into open-source content. If you customize Immich or Ente and offer that modified server to paying customers over the web, AGPL-3.0 generally triggers source-code offer obligations for your code changes."
+    },
+    {
+      "q": "Why were PhotoPrism and ImageMagick excluded even though both were pushed on 2026-12-25?",
+      "a": "Both photoprism/photoprism (40,570 stars) and ImageMagick/ImageMagick (18,154 stars) are actively maintained, unarchived repositories, yet GitHub returns NOASSERTION for their license metadata. Rather than guessing or misclassifying custom, dual, or composite license terms under a simplified badge, this audit excludes them from the clean-SPDX directory tier and flags them for manual LICENSE-file review."
+    },
+    {
+      "q": "Is digiKam dead because KDE/digikam is listed as archived?",
+      "a": "No claim is made about upstream digiKam development outside GitHub. This audit strictly reports that the specific KDE/digikam GitHub repository mirror evaluated here (813 stars, GPL-2.0) carries archived: true with its last push dated 2019-12-21, which triggered automatic exclusion from our active GitHub audit."
+    },
+    {
+      "q": "Which open-source repositories carry permissive licenses suited for embedding in a commercial photo SaaS?",
+      "a": "Inside the 15 cataloged repositories, 6 carry permissive licenses (60,705 stars): GraphiteEditor/Graphite and imgproxy/imgproxy under Apache-2.0, plus LibrePhotos/librephotos, h2non/imaginary, LycheeOrg/Lychee, and bpatrik/pigallery2 under MIT. Outside the 172 cards (media-skipped), thumbsup/thumbsup also uses MIT. Weak copyleft libvips/libvips (LGPL-2.1) is also widely used when dynamically linked as a replaceable library. Always confirm exact terms with legal counsel."
+    },
+    {
+      "q": "If I self-host Lychee, Piwigo, or Immich, do I still need paid cloud backup storage?",
+      "a": "Yes. Open-source software handles viewing, indexing, or editing, not redundant off-site durability or SLA guarantees. Pairing a self-hosted gallery with S3-compatible object storage such as Backblaze B2 ($6.95/TB/mo, 3× free egress) or Wasabi ($7.99/TB/mo, zero egress and zero API request charges) protects original client shoots against hardware failure or accidental deletion."
+    }
+  ],
+  "sources": [
+    { "label": "immich-app/immich (AGPL-3.0, 124,003 stars)", "url": "https://github.com/immich-app/immich" },
+    { "label": "ente/ente (AGPL-3.0, 31,331 stars)", "url": "https://github.com/ente/ente" },
+    { "label": "GraphiteEditor/Graphite (Apache-2.0, 28,372 stars)", "url": "https://github.com/GraphiteEditor/Graphite" },
+    { "label": "mickael-kerjean/filestash (AGPL-3.0, 14,992 stars)", "url": "https://github.com/mickael-kerjean/filestash" },
+    { "label": "darktable-org/darktable (GPL-3.0, 13,828 stars)", "url": "https://github.com/darktable-org/darktable" },
+    { "label": "libvips/libvips (LGPL-2.1, 11,916 stars)", "url": "https://github.com/libvips/libvips" },
+    { "label": "imgproxy/imgproxy (Apache-2.0, 11,268 stars)", "url": "https://github.com/imgproxy/imgproxy" },
+    { "label": "LibrePhotos/librephotos (MIT, 8,253 stars)", "url": "https://github.com/LibrePhotos/librephotos" },
+    { "label": "h2non/imaginary (MIT, 6,093 stars)", "url": "https://github.com/h2non/imaginary" },
+    { "label": "exiftool/exiftool (GPL-3.0, 5,474 stars)", "url": "https://github.com/exiftool/exiftool" },
+    { "label": "RawTherapee/RawTherapee (GPL-3.0, 4,355 stars)", "url": "https://github.com/RawTherapee/RawTherapee" },
+    { "label": "LycheeOrg/Lychee (MIT, 4,347 stars)", "url": "https://github.com/LycheeOrg/Lychee" },
+    { "label": "Piwigo/Piwigo (GPL-2.0, 3,901 stars)", "url": "https://github.com/Piwigo/Piwigo" },
+    { "label": "bpatrik/pigallery2 (MIT, 2,372 stars)", "url": "https://github.com/bpatrik/pigallery2" },
+    { "label": "Webreaper/Damselfly (GPL-3.0, 1,803 stars)", "url": "https://github.com/Webreaper/Damselfly" },
+    { "label": "photoview/photoview (Media-skipped, AGPL-3.0, 6,584 stars)", "url": "https://github.com/photoview/photoview" },
+    { "label": "thumbsup/thumbsup (Media-skipped, MIT, 863 stars)", "url": "https://github.com/thumbsup/thumbsup" },
+    { "label": "photoprism/photoprism (Excluded, NOASSERTION, 40,570 stars)", "url": "https://github.com/photoprism/photoprism" },
+    { "label": "ImageMagick/ImageMagick (Excluded, NOASSERTION, 18,154 stars)", "url": "https://github.com/ImageMagick/ImageMagick" },
+    { "label": "KDE/digikam (Excluded, GPL-2.0, archived, 813 stars)", "url": "https://github.com/KDE/digikam" },
+    { "label": "photostructure/photostructure-for-servers (Excluded, NOASSERTION, 292 stars)", "url": "https://github.com/photostructure/photostructure-for-servers" }
+  ]
+}

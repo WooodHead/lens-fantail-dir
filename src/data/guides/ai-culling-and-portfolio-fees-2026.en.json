@@ -1,0 +1,474 @@
+{
+  "slug": "ai-culling-and-portfolio-fees-2026",
+  "title": "AI Culling, Retouching, Portfolio & Cloud Storage Fees (2026)",
+  "subtitle": "Verified 2026 USD rate-card breakdown for Narrative, FilterPixel, Evoto, Photoroom, Clipping Magic, Krea, Format, Showit, Squarespace, Backblaze B2, and Wasabi—plus perpetual-license tools and 1 TB to 25 TB cloud storage math.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; NOT copyright or model-release legal advice, sales-tax filing advice, drone/FAA compliance certification, or cloud-backup SLA guarantees. All USD figures reflect the LensFantail verified snapshot dated 2026-12-25; confirm current plan limits, promotional renewal rates, egress overages, and licensing terms directly on each vendor website before purchasing.",
+  "sections": [
+    {
+      "heading": "Why Post-Production, Portfolio, and Storage Fees Must Be Modeled Together",
+      "paragraphs": [
+        "Most photography studios do not blow their software budget on a single subscription. They leak margin across four separate recurring bills: AI culling before editing, credit-metered retouching or background removal, public portfolio and print-store hosting, and long-term cloud storage for RAW archives. Across the 172 verified platforms in the LensFantail catalog (31 studio CRM, 36 portfolio and print, 37 AI culling and editing, 36 DAM and self-hosted, and 32 client galleries), only 46 platforms have fully modeled pricing—23 commercial USD rate cards, 8 freemium USD rate cards, and 15 active clean-SPDX open-source repositories. The remaining 126 tools rely on custom quotes, variable perpetual licenses, or vendor-specific bundles.",
+        "This guide examines the 11 verified USD rate-card platforms in post-production, portfolio hosting, and object storage, alongside 5 cataloged perpetual or add-on-quoted tools (Darkroom, Picflow, Luminar Neo, ON1 Photo RAW, and FastRawViewer) and SmugMug's RAW add-on as a hybrid benchmark. Every rate below comes directly from the 2026-12-25 verified snapshot with zero extrapolated tiers or assumed discounts.",
+        "Three distinct billing mechanics govern this part of a studio stack: flat monthly or annual tiers (predictable cost regardless of how hard you use the app within its stated limits), credit-metered plans (unit costs shift sharply depending on volume and renewal price), and per-TB cloud storage (linear capacity fees paired with egress rules that decide whether restoring or sharing large archives stays cheap)."
+      ],
+      "bullets": [
+        "Flat-tier culling and portfolio tools (Narrative, FilterPixel, Krea, Format, Showit, Squarespace) reward steady weekly shoots and predictable page traffic.",
+        "Credit-metered retouching and cutout tools (Evoto, Photoroom, Clipping Magic) look cheap on entry plans but demand strict per-credit tracking during wedding or e-commerce peaks.",
+        "Per-TB object storage (Backblaze B2 at $6.95/TB/mo and Wasabi at $7.99/TB/mo) eliminates artificial gallery tier jumps once your RAW archive passes 1 TB.",
+        "Perpetual and non-subscription software (Luminar Neo, ON1 Photo RAW, FastRawViewer, Darkroom) trades lower multi-year recurring spend for upgrade or maintenance renewal decisions."
+      ]
+    },
+    {
+      "heading": "Flat-Tier vs Credit-Metered AI Culling and Editing Rate Cards",
+      "paragraphs": [
+        "AI culling tools sit upstream of Lightroom or Capture One. Narrative and FilterPixel both charge flat recurring rates, yet they differ sharply in annual commitment and extra-shoot pricing. Narrative Select Lite runs $10/mo billed annually ($120/yr) or $15/mo billed monthly ($180/yr). Narrative Select Standard—positioned for high-volume culling into Lightroom or Capture One—costs $20/mo annually ($240/yr) or $29/mo monthly ($348/yr). FilterPixel publishes annual plans at $14.99/mo ($180/yr) for Standard, $34.99/mo ($420/yr) for Pro, and $64.99/mo ($780/yr) for Studio, with extra DeepCull shoots priced individually at $7.99.",
+        "Retouching, background removal, and generative editing vendors split into credit packs and daily-unit freemium tiers. Evoto anchors its Starter 800-credit annual tier at $80 for the first year ($89 standard renewal; vendor lists $6.99/mo estimated). Higher credit tiers scale up to $100.99/mo estimated. That makes Evoto straightforward to model on entry portrait volume, while heavier wedding or commercial volume requires watching how fast exported images burn through annual credits.",
+        "Photoroom and Clipping Magic target high-volume cutout and e-commerce work with very different credit structures. Photoroom billed yearly lists Pro at $7.50/mo ($90.00/yr) for 8,000 AI credits, Max at $20.99/mo ($251.88/yr) for 25,000 credits, and Ultra at $82.50/mo ($990.00/yr) for 75,000 credits. Clipping Magic charges monthly credit tiers: Light at $3.99 (15 credits), Standard at $7.99 (100 credits), Pro at $19.99 (500 credits), Pro-1k at $29.99 (1,000 credits), plus higher tiers Pro-2k at $44.99 and Pro-4k at $74.99 (exact credit counts for Pro-2k and Pro-4k are not listed in the verified snapshot, so verify directly before ordering). Meanwhile, Krea operates a freemium daily-unit model: Free at $0 (100 units/day), Basic at $5/mo annual ($9/mo monthly), and Pro at $21/mo annual ($42/mo monthly)."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model",
+          "Verified Annual Rate (USD)",
+          "Verified Monthly / Promo Notes",
+          "Allowance / Add-On"
+        ],
+        "rows": [
+          [
+            "Narrative",
+            "Flat tier (commercial)",
+            "Lite $10/mo ($120/yr); Standard $20/mo ($240/yr)",
+            "Lite $15/mo; Standard $29/mo monthly",
+            "High-volume culling to Lightroom / Capture One on Standard"
+          ],
+          [
+            "FilterPixel",
+            "Flat tier (commercial)",
+            "Standard $14.99/mo ($180/yr); Pro $34.99/mo ($420/yr); Studio $64.99/mo ($780/yr)",
+            "Annual plans shown in snapshot",
+            "Extra DeepCull shoot: $7.99"
+          ],
+          [
+            "Evoto",
+            "Credit tier (commercial)",
+            "Starter $80 first yr ($89 std; $6.99/mo est.)",
+            "Higher credit tiers scale up to $100.99/mo est.",
+            "800 credits/yr on Starter"
+          ],
+          [
+            "Photoroom",
+            "Credit tier (commercial)",
+            "Pro $7.50/mo ($90.00/yr); Max $20.99/mo ($251.88/yr); Ultra $82.50/mo ($990.00/yr)",
+            "Billed yearly rates shown",
+            "8,000 / 25,000 / 75,000 AI credits"
+          ],
+          [
+            "Clipping Magic",
+            "Credit tier (commercial)",
+            "Monthly credit tiers listed",
+            "Light $3.99; Standard $7.99; Pro $19.99; Pro-1k $29.99; Pro-2k $44.99; Pro-4k $74.99",
+            "15 / 100 / 500 / 1,000 credits on first four tiers"
+          ],
+          [
+            "Krea",
+            "Flat tier (freemium)",
+            "Free $0; Basic $5/mo ($60/yr); Pro $21/mo ($252/yr)",
+            "Basic $9/mo; Pro $42/mo monthly",
+            "100 units/day on Free"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Unit-Cost Math on Credit-Metered Retouching and Background Removal",
+      "paragraphs": [
+        "Headline monthly prices hide wide swings in effective cost per credit. Dividing each verified tier price by its verified credit allowance exposes which plans reward volume and which ones penalize occasional users. On Clipping Magic, jumping from Light ($3.99 for 15 credits) to Standard ($7.99 for 100 credits) slashes the per-credit price by nearly 70 percent, from $0.266 down to $0.0799. Stepping up to Pro ($19.99 for 500 credits) halves it again to $0.0400, and Pro-1k ($29.99 for 1,000 credits) brings it down to $0.0300. If you process even 51 background cutouts in a single month, upgrading past Light is cheaper than paying higher unit rates.",
+        "Evoto sits in a completely different category—full portrait retouching rather than single-purpose masking—so its implied unit cost is higher in raw cents yet replaces far more manual slider work. At the Starter 800-credit annual tier, $80 in year one equals $0.1000 per credit, rising to $0.1113 per credit at the $89 standard renewal. Notice that the vendor's headline $6.99/mo estimate multiplies out to $83.88/yr, sitting between the first-year promo ($80) and standard renewal ($89).",
+        "Photoroom presents an unusual pricing curve on its headline yearly rates. Based solely on the listed annual monthly equivalents and credit counts, Pro ($7.50/mo for 8,000 credits) works out to $0.000938 per credit, Max ($20.99/mo for 25,000 credits) drops to $0.000840 per credit, and Ultra ($82.50/mo for 75,000 credits) climbs back up to $0.001100 per credit. That reversal does not necessarily mean Ultra is overpriced—higher plans may include non-credit team or workflow allowances not detailed in our verified summary—so larger e-commerce studios should verify included features on photoroom.com/pricing before moving from Max to Ultra rather than assuming bulk credit discounts keep improving."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "Verified Price Basis",
+          "Verified Credits",
+          "Implied Cost per Credit",
+          "Annualized Spend (USD)"
+        ],
+        "rows": [
+          [
+            "Evoto Starter (Year 1)",
+            "$80/yr first-year promo",
+            "800 / year",
+            "$0.1000",
+            "$80.00"
+          ],
+          [
+            "Evoto Starter (Standard)",
+            "$89/yr standard renewal",
+            "800 / year",
+            "$0.1113",
+            "$89.00"
+          ],
+          [
+            "Photoroom Pro",
+            "$7.50/mo billed yearly",
+            "8,000",
+            "$0.000938",
+            "$90.00"
+          ],
+          [
+            "Photoroom Max",
+            "$20.99/mo billed yearly",
+            "25,000",
+            "$0.000840",
+            "$251.88"
+          ],
+          [
+            "Photoroom Ultra",
+            "$82.50/mo billed yearly",
+            "75,000",
+            "$0.001100",
+            "$990.00"
+          ],
+          [
+            "Clipping Magic Light",
+            "$3.99/mo",
+            "15 / month",
+            "$0.2660",
+            "$47.88"
+          ],
+          [
+            "Clipping Magic Standard",
+            "$7.99/mo",
+            "100 / month",
+            "$0.0799",
+            "$95.88"
+          ],
+          [
+            "Clipping Magic Pro",
+            "$19.99/mo",
+            "500 / month",
+            "$0.0400",
+            "$239.88"
+          ],
+          [
+            "Clipping Magic Pro-1k",
+            "$29.99/mo",
+            "1,000 / month",
+            "$0.0300",
+            "$359.88"
+          ]
+        ]
+      },
+      "bullets": [
+        "Note on Photoroom credit periods: the verified snapshot lists credit totals alongside annual monthly prices without stating whether the pool resets monthly or annually; confirm reset cadence on photoroom.com/pricing before committing.",
+        "Always benchmark credit packs against flat-tier culling tools: Narrative Select Standard ($240/yr annual) or FilterPixel Standard ($180/yr annual) have predictable flat ceilings, while Evoto and Clipping Magic scale directly with image count.",
+        "Before renewing promotional first-year plans, recalculate cost per credit using the standard renewal figure rather than year-one teasers."
+      ]
+    },
+    {
+      "heading": "Portfolio Websites & Store Commissions: Format vs Showit vs Squarespace",
+      "paragraphs": [
+        "Portfolio builders appear interchangeable until you inspect renewal pricing, built-in storage caps, and storefront transaction commissions. Format runs three commercial tiers tailored to photographers. Basic costs $10/mo billed annually ($120/yr) or $14/mo monthly. Pro displays a $12/mo first-year promo ($144/yr) before resetting to $17/mo standard annual ($204/yr) or $24/mo monthly ($288/yr) with 100 GB of storage. Pro Plus advertises a $15/mo promo ($180/yr) before resetting to $26/mo standard annual ($312/yr) or $36/mo monthly ($432/yr) with 1 TB of storage. The year-two jump on Format Pro Plus is steep—an extra $11/mo or $132/yr—so studios should budget on the $26/mo standard annual rate, not the intro promo.",
+        "Showit uses straightforward annual USD pricing geared heavily toward wedding, portrait, and editorial photographers pairing visual layouts with blogging. The base Showit plan costs $259/yr ($21.58/mo), Basic Starter Blog costs $326/yr ($27.17/mo), and Advanced Blog costs $470/yr ($39.17/mo). Showit does not list a separate promo-to-standard cliff in our verified snapshot, making multi-year budgeting easier than intro-promo builders.",
+        "Squarespace ties its pricing ladder directly to e-commerce commissions. Basic costs $19/mo annual ($25/mo monthly) with a 2% store fee. Core removes that 2% fee at $29/mo annual ($39/mo monthly), while Plus runs $49/$65 and Advanced runs $99/$139. That gives photographers a clean break-even equation: on annual billing, Core costs $10/mo more than Basic, so selling exactly $500/mo ($6,000/yr) through the Squarespace store offsets the 2% fee. On monthly billing, the $14/mo gap breaks even at $700/mo in store sales. Below those thresholds, Basic plus the 2% fee is strictly cheaper; above them, Core saves money every single month."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Plan Tier",
+          "Annual Price (USD)",
+          "Monthly / Standard Price",
+          "Storage / Store Fee Note"
+        ],
+        "rows": [
+          [
+            "Format",
+            "Basic",
+            "$10/mo ($120/yr)",
+            "$14/mo monthly",
+            "Entry portfolio tier"
+          ],
+          [
+            "Format",
+            "Pro",
+            "$12/mo 1st-yr promo ($17/mo std)",
+            "$24/mo monthly",
+            "100 GB storage"
+          ],
+          [
+            "Format",
+            "Pro Plus",
+            "$15/mo promo ($26/mo std)",
+            "$36/mo monthly",
+            "1 TB storage"
+          ],
+          [
+            "Showit",
+            "Showit",
+            "$259/yr ($21.58/mo)",
+            "Annual USD pricing listed",
+            "Base visual portfolio site"
+          ],
+          [
+            "Showit",
+            "Basic Starter Blog",
+            "$326/yr ($27.17/mo)",
+            "Annual USD pricing listed",
+            "Includes starter blog tier"
+          ],
+          [
+            "Showit",
+            "Advanced Blog",
+            "$470/yr ($39.17/mo)",
+            "Annual USD pricing listed",
+            "Includes advanced blog tier"
+          ],
+          [
+            "Squarespace",
+            "Basic",
+            "$19/mo ($228/yr)",
+            "$25/mo monthly",
+            "2% store fee ($500/mo ann break-even vs Core)"
+          ],
+          [
+            "Squarespace",
+            "Core",
+            "$29/mo ($348/yr)",
+            "$39/mo monthly",
+            "0% store fee"
+          ],
+          [
+            "Squarespace",
+            "Plus / Advanced",
+            "Plus $49/mo; Advanced $99/mo",
+            "Plus $65/mo; Advanced $139/mo",
+            "Higher commerce tiers"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cloud Storage Math: 1 TB, 5 TB, 10 TB, and 25 TB (Egress Trade-Offs)",
+      "paragraphs": [
+        "Client gallery platforms charge steeply once you keep multi-year RAW archives inside them, which is why serious studios split active delivery from cold object storage. Backblaze B2 and Wasabi dominate our verified per-TB category. Backblaze B2 charges $6.95/TB/mo pay-as-you-go with free egress up to 3× stored capacity and no minimum file size or duration fees. Wasabi starts at $7.99/TB/mo billed monthly with zero egress fees and zero API request charges.",
+        "Looking strictly at base capacity before over-cap egress, Backblaze B2 saves $1.04/TB/mo ($12.48/TB/yr) compared with Wasabi. At 1 TB that gap is only $12.48/yr; at 5 TB it widens to $62.40/yr; at 10 TB it hits $124.80/yr; and at 25 TB it reaches $312.00/yr. In exchange for paying roughly 15 percent more per terabyte, Wasabi removes egress caps and API request metering entirely—a major advantage for studios constantly syncing thumbnails, serving bulk downloads, or running automated backup verification tools that generate frequent read calls.",
+        "Backblaze B2's free egress allowance scales automatically with capacity: 3 TB/mo free at 1 TB stored, 15 TB/mo free at 5 TB stored, 30 TB/mo free at 10 TB stored, and 75 TB/mo free at 25 TB stored. Most working photographers doing routine archival backups and occasional full-shoot restores stay comfortably inside 3× stored capacity. However, if a studio pulls an entire 25 TB archive more than three times in a single month—or pipes public gallery delivery directly off B2—check the current over-cap egress fee directly on backblaze.com/cloud-storage/pricing, because that overage rate is not recorded in our verified snapshot.",
+        "For context inside the same verified catalog, Picflow charges $24/mo ($288/yr) for a 1 TB storage add-on on top of its base plan, while SmugMug offers a RAW add-on at $10/mo for the first 1 TB and $6/mo for each additional TB (requiring a base SmugMug annual plan: Direct $20/mo, Portfolio $23.50/mo, or Pro $37/mo). Notice the striking math at scale: SmugMug's RAW add-on alone is $34/mo at 5 TB, $64/mo at 10 TB, and $154/mo at 25 TB—slightly below B2 on marginal terabytes—yet once you add SmugMug Direct ($20/mo), the combined bill becomes $30/mo at 1 TB, $54/mo at 5 TB, $84/mo at 10 TB, and $174/mo at 25 TB. At 25 TB, SmugMug Direct + RAW ($174.00/mo) is virtually tied with raw B2 ($173.75/mo) and cheaper than raw Wasabi ($199.75/mo), though B2 and Wasabi are independent S3-compatible object buckets rather than tied to a single gallery vendor."
+      ],
+      "table": {
+        "headers": [
+          "Stored Capacity",
+          "Backblaze B2 ($6.95/TB/mo)",
+          "B2 Free Egress Cap (3×)",
+          "Wasabi ($7.99/TB/mo)",
+          "Wasabi − B2 Base Diff",
+          "SmugMug Direct + RAW Add-On*"
+        ],
+        "rows": [
+          [
+            "1 TB",
+            "$6.95/mo ($83.40/yr)",
+            "3 TB / month",
+            "$7.99/mo ($95.88/yr)",
+            "+$1.04/mo (+$12.48/yr)",
+            "$30.00/mo ($20 base + $10 RAW)"
+          ],
+          [
+            "5 TB",
+            "$34.75/mo ($417.00/yr)",
+            "15 TB / month",
+            "$39.95/mo ($479.40/yr)",
+            "+$5.20/mo (+$62.40/yr)",
+            "$54.00/mo ($20 base + $34 RAW)"
+          ],
+          [
+            "10 TB",
+            "$69.50/mo ($834.00/yr)",
+            "30 TB / month",
+            "$79.90/mo ($958.80/yr)",
+            "+$10.40/mo (+$124.80/yr)",
+            "$84.00/mo ($20 base + $64 RAW)"
+          ],
+          [
+            "25 TB",
+            "$173.75/mo ($2,085.00/yr)",
+            "75 TB / month",
+            "$199.75/mo ($2,397.00/yr)",
+            "+$26.00/mo (+$312.00/yr)",
+            "$174.00/mo ($20 base + $154 RAW)"
+          ]
+        ]
+      },
+      "bullets": [
+        "*SmugMug Direct + RAW Add-On uses the verified annual Direct base plan ($20/mo) plus RAW add-on ($10 first TB, then $6/TB/mo); choosing Portfolio ($23.50/mo) adds $3.50/mo and Pro ($37/mo) adds $17/mo.",
+        "Gallery add-on check: Picflow's 1 TB add-on ($24/mo, $288/yr) plus an undisclosed base tier costs more than 3× standalone B2 at 1 TB, making cold RAW offloading essential.",
+        "Duration and request-fee check: Backblaze B2 explicitly carries no minimum file size or duration fees, while Wasabi explicitly advertises zero egress fees and zero API request charges. Check each vendor's current fine print before scripting heavy deletion or archival rotation."
+      ]
+    },
+    {
+      "heading": "Perpetual Licenses and Quote-Based Post-Production Alternatives",
+      "paragraphs": [
+        "Not every studio wants another monthly bill ticking down during slow winter months. Five notable platforms inside the 172 verified LensFantail catalog offer perpetual licenses, non-subscription booth licensing, or add-on-based quotes rather than straightforward recurring USD SaaS rate cards. Understanding their verified cost structure keeps comparisons honest when weighing recurring AI subscriptions against buy-once desktop software.",
+        "FastRawViewer is a dedicated RAW culling and inspection desktop application sold under a one-time license (exact license price quoted on fastrawviewer.com). For studios willing to review exposure histograms, focus peaking, and sharpness manually, a one-time tool removes recurring culling fees completely compared to Narrative Select ($120–$240/yr annual) or FilterPixel ($180–$780/yr annual). Luminar Neo lists a one-time lifetime payment of $159 promo ($477 list)—a $318 discount on promotional pricing—giving cross-device AI editing without mandatory monthly charges. ON1 Photo RAW publishes both perpetual license and annual subscription options on on1.com, letting editors choose between ownership and continuous upgrades.",
+        "Event and commercial delivery specialists add two more pricing patterns. Darkroom Booth sells non-subscription event booth software with base licenses quoted on darkroomsoftware.com/pricing and optional maintenance renewals clearly posted at $95/yr if renewed within 6 months, or $195/yr after 6 months—a $100 penalty for letting maintenance lapse past half a year. Picflow handles visual review and client photo galleries with base tiers quoted on picflow.com/pricing, while listing its 1 TB storage add-on explicitly at $24/mo ($288/yr). Notice that across all five tools, keeping exact vendor quote notes separate from flat monthly rate cards avoids fake apple-to-orange comparisons."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "License / Billing Style",
+          "Verified Pricing Facts",
+          "Best-Fit Studio Use Case"
+        ],
+        "rows": [
+          [
+            "Darkroom",
+            "Non-subscription + optional maintenance",
+            "Base license quoted on site; maintenance $95/yr (within 6 mo) or $195/yr (after 6 mo)",
+            "Event photo booth operators wanting predictable non-SaaS base ownership"
+          ],
+          [
+            "Picflow",
+            "Base tiers quoted + flat storage add-on",
+            "1 TB storage add-on $24/mo ($288/yr); base plan tiers on picflow.com/pricing",
+            "Visual review and commercial client galleries needing structured feedback"
+          ],
+          [
+            "Luminar Neo",
+            "One-time lifetime payment",
+            "$159 promo ($477 list); cross-device AI photo editor",
+            "Solo photographers avoiding recurring monthly photo-editor subscriptions"
+          ],
+          [
+            "ON1 Photo RAW",
+            "Dual option (perpetual or annual)",
+            "Perpetual license and annual subscription options listed on on1.com",
+            "Desktop RAW editors choosing between ownership and annual update cadence"
+          ],
+          [
+            "FastRawViewer",
+            "One-time desktop license",
+            "One-time license pricing listed on fastrawviewer.com",
+            "Fast manual RAW inspection and culling with zero per-shoot AI fee"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Assembling Realistic Post-Production & Storage Stacks by Studio Size",
+      "paragraphs": [
+        "Putting the verified rate cards side by side reveals how lean a modern photography stack can be when every tool matches actual volume. Rather than chasing unlimited everything plans, pair one culling tool, one portfolio platform matched to your store revenue, and one cold object-storage bucket sized to real archive growth. The three sample stacks below use only verified annual rates from this guide (excluding any quoted base licenses such as FastRawViewer or Darkroom, and excluding sales tax, payment processing, or custom domains).",
+        "A solo portrait or part-time wedding shooter storing 1 TB can start with Narrative Select Lite ($10/mo annual), Format Basic ($10/mo annual), and Backblaze B2 for 1 TB ($6.95/mo). That totals $26.95/mo ($323.40/yr)—less than a single Pro tier on many all-in-one suites. Adding Evoto Starter ($80 first year, $89 standard) raises year one to roughly $33.62/mo equivalent ($403.40/yr) while covering 800 portrait retouch exports.",
+        "A full-time wedding and brand studio holding 5 TB of active RAW backups and selling more than $500/mo in prints or presets benefits from Narrative Select Standard ($20/mo annual), Squarespace Core ($29/mo annual, 0% store fee), and Backblaze B2 5 TB ($34.75/mo, with 15 TB/mo free egress). Total verified recurring spend: $83.75/mo ($1,005.00/yr). Swapping B2 for Wasabi 5 TB ($39.95/mo) adds just $5.20/mo ($62.40/yr) to eliminate egress caps and API request charges entirely.",
+        "A high-volume e-commerce or multi-shooter studio maintaining 10 TB of backups and processing thousands of cutouts can combine FilterPixel Pro ($34.99/mo annual), Photoroom Max ($20.99/mo annual, 25,000 credits), Showit Advanced Blog ($470/yr, $39.17/mo), and Wasabi 10 TB ($79.90/mo). Total verified stack cost: $175.05/mo equivalent ($2,100.56/yr)—clear, modular, and free of surprise commission drag."
+      ],
+      "bullets": [
+        "Budget Solo (1 TB): Narrative Lite ($10/mo) + Format Basic ($10/mo) + Backblaze B2 1 TB ($6.95/mo) = $26.95/mo ($323.40/yr).",
+        "Full-Time Wedding / Brand (5 TB): Narrative Standard ($20/mo) + Squarespace Core ($29/mo) + Backblaze B2 5 TB ($34.75/mo) = $83.75/mo ($1,005.00/yr).",
+        "High-Volume Commercial (10 TB): FilterPixel Pro ($34.99/mo) + Photoroom Max ($20.99/mo) + Showit Advanced Blog ($39.17/mo) + Wasabi 10 TB ($79.90/mo) = $175.05/mo ($2,100.56/yr).",
+        "Before renewing Format Pro or Pro Plus, swap the promo price ($12 or $15/mo) for the standard annual renewal ($17 or $26/mo) in your spreadsheet."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does Wasabi ($7.99/TB/mo) make more sense than Backblaze B2 ($6.95/TB/mo)?",
+      "a": "Backblaze B2 saves $1.04/TB/mo ($12.48/TB/yr) on base storage and includes free egress up to 3× your stored capacity—enough for 15 TB/mo free downloads on a 5 TB archive. Wasabi becomes the safer budget choice when automated sync jobs, heavy client restores, or constant API read requests risk pushing past B2's 3× egress cap or accruing request charges, because Wasabi explicitly advertises zero egress fees and zero API request charges."
+    },
+    {
+      "q": "At what store revenue should photographers upgrade Squarespace from Basic to Core?",
+      "a": "Squarespace Basic carries a 2% store fee at $19/mo annual ($25/mo monthly), while Core drops the store fee to 0% at $29/mo annual ($39/mo monthly). On annual billing, the $10/mo gap breaks even at exactly $500/mo ($6,000/yr) in online sales. On monthly billing, the $14/mo gap breaks even at $700/mo. Below those sales levels, Basic costs less even after paying the 2% commission."
+    },
+    {
+      "q": "Is Format Pro Plus still a bargain after the first-year promo expires?",
+      "a": "At the $15/mo promo rate ($180/yr), Format Pro Plus with 1 TB of storage is aggressively priced. However, our verified snapshot lists the standard annual renewal at $26/mo ($312/yr) and monthly billing at $36/mo ($432/yr). If you actually need 1 TB for live portfolio assets, compare that $26/mo renewal directly against pairing Format Basic ($10/mo annual) with standalone Backblaze B2 1 TB ($6.95/mo) for cold storage ($16.95/mo combined)."
+    },
+    {
+      "q": "How do Narrative and FilterPixel differ on predictable studio budgeting?",
+      "a": "Narrative Select offers both monthly and annual billing—Lite at $10/mo annual ($15 monthly) and Standard at $20/mo annual ($29 monthly)—for culling into Lightroom or Capture One. FilterPixel's verified snapshot lists annual plans at $14.99/mo ($180/yr), $34.99/mo ($420/yr), and $64.99/mo ($780/yr), plus $7.99 for an extra DeepCull shoot. Seasonal photographers who prefer pausing subscriptions in winter get more flexibility from Narrative's monthly option."
+    },
+    {
+      "q": "Why does Photoroom Ultra show a higher implied cost per credit than Max?",
+      "a": "Dividing the verified yearly headline prices by listed credit counts produces $0.000938/credit on Pro ($7.50 for 8,000), $0.000840/credit on Max ($20.99 for 25,000), and $0.001100/credit on Ultra ($82.50 for 75,000). Because higher plans may bundle extra team features or rights not captured in our rate-card summary, confirm exactly what Ultra includes on photoroom.com/pricing before upgrading beyond Max purely for credit volume."
+    },
+    {
+      "q": "How should studios factor perpetual tools like Luminar Neo, ON1, Darkroom, and FastRawViewer into annual budgets?",
+      "a": "Treat one-time purchases as multi-year amortized costs rather than zero-cost software. Luminar Neo lists a $159 promo ($477 list) one-time lifetime payment; FastRawViewer offers a one-time license quoted on its site; ON1 Photo RAW lets buyers choose between perpetual and annual subscription options; and Darkroom charges a quoted base booth license plus optional maintenance at $95/yr if renewed within 6 months or $195/yr after 6 months. Letting Darkroom maintenance lapse past 6 months costs an extra $100 per renewal."
+    },
+    {
+      "q": "Can SmugMug's RAW add-on replace Backblaze B2 or Wasabi?",
+      "a": "At 25 TB, SmugMug Direct ($20/mo annual) plus its RAW add-on ($10 first TB + 24 × $6 = $154/mo) totals $174.00/mo—essentially matching raw Backblaze B2 ($173.75/mo) and beating Wasabi ($199.75/mo). At 1 TB to 10 TB, however, B2 and Wasabi remain noticeably cheaper because SmugMug requires a base plan ($20–$37/mo). B2 and Wasabi also remain vendor-neutral S3-compatible buckets independent of your client gallery platform."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Narrative — Select Pricing",
+      "url": "https://narrative.so/pricing"
+    },
+    {
+      "label": "FilterPixel — Official Pricing",
+      "url": "https://accounts.filterpixel.com/pricing"
+    },
+    {
+      "label": "Evoto — Payment & Credit Tiers",
+      "url": "https://www.evoto.ai/payment"
+    },
+    {
+      "label": "Photoroom — Pricing",
+      "url": "https://www.photoroom.com/pricing"
+    },
+    {
+      "label": "Clipping Magic — Credit Pricing",
+      "url": "https://clippingmagic.com/pricing"
+    },
+    {
+      "label": "Krea — Pricing",
+      "url": "https://www.krea.ai/pricing"
+    },
+    {
+      "label": "Format — Portfolio Pricing",
+      "url": "https://www.format.com/pricing-portfolio"
+    },
+    {
+      "label": "Showit — Pricing Plans",
+      "url": "https://showit.com/pricing/"
+    },
+    {
+      "label": "Squarespace — Pricing",
+      "url": "https://www.squarespace.com/pricing"
+    },
+    {
+      "label": "Backblaze B2 — Cloud Storage Pricing",
+      "url": "https://www.backblaze.com/cloud-storage/pricing"
+    },
+    {
+      "label": "Wasabi — Cloud Storage Pricing",
+      "url": "https://wasabi.com/pricing"
+    },
+    {
+      "label": "SmugMug — Plans & RAW Add-On",
+      "url": "https://www.smugmug.com/plans"
+    },
+    {
+      "label": "Darkroom Software — Pricing & Maintenance",
+      "url": "https://www.darkroomsoftware.com/pricing/"
+    },
+    {
+      "label": "Picflow — Pricing & Storage Add-On",
+      "url": "https://picflow.com/pricing"
+    },
+    {
+      "label": "Skylum — Luminar Neo Official Site",
+      "url": "https://skylum.com/"
+    },
+    {
+      "label": "ON1 Photo RAW — Official Site",
+      "url": "https://www.on1.com/"
+    },
+    {
+      "label": "FastRawViewer — Official Site",
+      "url": "https://www.fastrawviewer.com/"
+    }
+  ]
+}

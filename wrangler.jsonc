@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lens-fantail-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "lens-fantail-dir-dev",
+      "routes": [
+        {
+          "pattern": "lensfantail-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "11e741fe75ca583f3a4fa42d34fc8f33"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "lens-fantail-dir-db-dev",
+          "database_id": "3aa3faec-974f-4ee4-b96e-958fe8fbd656"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "lens-fantail-dir",
+      "routes": [
+        {
+          "pattern": "lensfantail.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "29 22 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "11e741fe75ca583f3a4fa42d34fc8f33"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "lens-fantail-dir-db",
+          "database_id": "c042a1ca-6c2c-4bac-a10d-20e392d07f07"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

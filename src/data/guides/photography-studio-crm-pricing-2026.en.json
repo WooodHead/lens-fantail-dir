@@ -1,0 +1,181 @@
+{
+  "slug": "photography-studio-crm-pricing-2026",
+  "title": "Photography Studio CRM & Booking Software Fees (2026)",
+  "subtitle": "Compare HoneyBook, Dubsado, Studio Ninja, Sprout Studio, 17hats, Light Blue, Indy, Moxie, Bonsai, Plutio, Cal.com, Session, Acuity Scheduling, and Frame.io across billing models, storage, device limits, and add-ons.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; NOT copyright or model-release legal advice, sales-tax filing advice, drone/FAA compliance certification, or cloud-backup SLA guarantees. Confirm live billing intervals, seat definitions, tax obligations, and optional add-on fees directly on each vendor's official pricing page before subscribing.",
+  "sections": [
+    {
+      "heading": "Why Headline CRM Prices Mislead Photographers",
+      "paragraphs": [
+        "This guide examines fourteen verified studio CRM, booking, and client-review platforms inside the LensFantail 2026 pricing catalog: HoneyBook, Dubsado, Studio Ninja, Sprout Studio, 17hats, Light Blue Software, Indy, Moxie, Bonsai, Plutio, Cal.com, Session, Acuity Scheduling, and Frame.io. Every rate comes from our 2026-12-25 USD rate-card snapshot.",
+        "Across LensFantail's 172 verified platforms in five categories, 31 tools sit inside studio CRM. The broader catalog combines 23 commercial USD rate cards, 8 freemium USD rate cards, and 15 active clean-SPDX open-source repositories (272,308 GitHub stars) for 46 modeled entries, alongside 126 quote-based platforms. (Side note: ShootProof, Zenfolio, and Bloom were benchmarked for pricing UX reference only and excluded from the 172 catalog cards because automated live preview capture was blocked or incomplete.)",
+        "Comparing raw entry prices across studio CRMs produces bad decisions because these fourteen vendors charge using four completely different units: flat studio tiers, per-user or per-member seats, synced-device counts, and multi-year prepay bundles. A $15/member/mo review tool becomes more expensive than an unlimited-team CRM as soon as you add associates, editors, and assistants."
+      ],
+      "bullets": [
+        "Flat studio tiers: HoneyBook, Dubsado, Studio Ninja, Sprout Studio, 17hats, Indy, Moxie, Plutio, Session, and Acuity Scheduling.",
+        "Per-user or per-member seat billing: Bonsai, Cal.com, and Frame.io.",
+        "Synced-device billing: Light Blue Software prices tiers at 10, 15, or 20 synced devices instead of user seats.",
+        "Gallery-included CRMs: Sprout Studio (50 GB to unlimited storage) and Session (3 GB included, extra storage from $7/mo) combine booking and photo delivery inside one bill."
+      ]
+    },
+    {
+      "heading": "2026 Master Rate Card: 14 Studio CRM, Booking & Review Tools",
+      "paragraphs": [
+        "The master table below covers all fourteen verified platforms side by side. Note which tools publish a $0 forever or basic free plan (Indy, Cal.com, Frame.io), which restrict active jobs or shoots (Studio Ninja Starter, Sprout Studio Lite and Basic), and which charge extra for white-label branding, SSO, or additional storage."
+      ],
+      "table": {
+        "headers": ["Platform", "Primary Role", "Billing Unit", "Free / Entry Tier", "Mid & Upper Tiers", "Notable Caps & Add-Ons"],
+        "rows": [
+          ["HoneyBook", "Studio CRM & invoicing", "Flat tier", "Starter: $30/mo ann ($36 mo, 2 lead forms)", "Essentials: $38/$59 (scheduler, QuickBooks); Premium: $83/$129 (unlimited team)", "No free tier listed; lead form & team differences"],
+          ["Dubsado", "Studio CRM & workflows", "Flat tier", "Starter: $335/yr ($27.92/mo) or $35/mo", "Premier: $525/yr ($43.75/mo) or $55/mo (scheduling, workflows, public proposals, Zapier)", "No free tier listed"],
+          ["Studio Ninja", "Photo-specific CRM", "Flat tier", "Starter: $16/mo USD listed (5 active jobs)", "Pro: $27/mo (3 users, unlimited jobs); Master: $40/mo (3 brands)", "Annual billing saves 17%"],
+          ["Sprout Studio", "CRM + gallery suite", "Flat tier", "Lite: $19/mo (10 shoots, 50 GB)", "Basic: $36 (20 shoots, 100 GB); Pro: $51 (unlimited shoots, 200 GB); Unlimited: $69", "Built-in gallery storage; shoot caps below Pro"],
+          ["17hats", "Solo studio CRM", "Flat tier", "7-day free trial; 1 all-features plan", "$600/yr ($50/mo), $60/mo monthly, or $800 per 2 years ($33.33/mo equiv)", "Upfront 2-yr prepay option"],
+          ["Light Blue Software", "Desktop-synced CRM", "By synced devices", "10 devices: $47.50/mo USD listed", "15 devices: $62.50/mo; 20 devices: $77.50/mo", "Each +5 devices adds $15/mo"],
+          ["Indy", "Freelance CRM suite", "Freemium, flat tier", "Free: $0 unlimited basic tools", "Pro Bundle: $12.50/mo billed $300 every 2 years", "Requires 2-year prepay for Pro Bundle"],
+          ["Moxie", "Freelance & small team CRM", "Flat tier", "Starter: $10/mo ann ($120/yr) or $12/mo", "Pro: $20/mo ann ($240/yr) or $25/mo; Teams: $32/mo ann ($385/yr) or $40/mo", "Annual saves 16.7% to 20.0%"],
+          ["Bonsai", "Proposals, contracts, CRM", "Per user", "Basic: $9/user/mo ann ($15 mo)", "Essentials: $19/$25; Premium: $29/$39; Elite: $49/$59 per user/mo", "Total rises linearly with team headcount"],
+          ["Plutio", "Client portal & CRM", "Flat tier", "Core: $19/mo", "Pro: $49/mo; Max: $199/mo", "White-label +$9/mo; SSO +$5/mo"],
+          ["Cal.com", "Scheduling & booking", "Freemium, per user", "Free: $0 forever for individuals", "Teams: $12/user/mo yearly; Organizations: $28/user/mo yearly", "Zero cost for solo booking"],
+          ["Session", "Mini-session booking + gallery", "Flat tier", "$19/mo monthly (unlimited bookings, 3 GB)", "Single base plan plus storage add-ons", "Extra storage add-on from $7/mo"],
+          ["Acuity Scheduling", "Appointment booking", "Flat tier", "Starter: $16/mo ann ($20 mo, 1 calendar)", "Standard: $27/$34; Premium: $55/$69", "Starter limited to 1 calendar"],
+          ["Frame.io", "Video & creative review", "Freemium, per member", "Free: $0 (2 members, 2 GB)", "Pro: $15/member/mo; Team: $25/member/mo; Enterprise custom", "2 GB cap on Free tier"]
+        ]
+      }
+    },
+    {
+      "heading": "Flat-Rate Tiers vs Per-User Team Scaling Math",
+      "paragraphs": [
+        "Solo photographers almost always save money with per-user or freemium tools such as Cal.com Free ($0), Bonsai Basic ($9/user/mo annual), or Frame.io Free ($0 for up to 2 members). The picture flips once a studio hires a second shooter, associate photographer, studio manager, and editor who all need logins.",
+        "Studio Ninja Pro ($27/mo listed monthly) includes 3 users and unlimited jobs right out of the box—roughly $9 per user before its 17% annual discount. HoneyBook Premium costs $83/mo annual ($996/yr) or $129/mo monthly with unlimited team members, which beats five seats on Bonsai Premium ($145/mo ann, $1,740/yr) by $62/mo ($744/yr) and beats five seats on Bonsai Elite ($245/mo ann, $2,940/yr) by $162/mo ($1,944/yr). Frame.io illustrates the same curve for video-hybrid studios: five members on Frame.io Team cost $125/mo ($1,500/yr), more than HoneyBook Premium annual and far above Cal.com Teams at $60/mo ($720/yr) for five scheduling seats.",
+        "The team-cost matrix below models 1-person, 3-person, and 5-person budgets using verified annual rates where available and listed monthly rates where annual figures are not specified in our snapshot. Always verify seat access rules on each vendor page before migrating active client accounts."
+      ],
+      "table": {
+        "headers": ["Platform & Plan", "Pricing Basis", "1 Person / mo", "3 People / mo", "5 People / mo", "5-Person Annual Total"],
+        "rows": [
+          ["Bonsai Premium (annual)", "Per user", "$29.00", "$87.00", "$145.00", "$1,740.00/yr"],
+          ["Bonsai Elite (annual)", "Per user", "$49.00", "$147.00", "$245.00", "$2,940.00/yr"],
+          ["Cal.com Teams (yearly)", "Per user", "$0 (Free solo) / $12", "$36.00", "$60.00", "$720.00/yr"],
+          ["Cal.com Organizations (yearly)", "Per user", "$28.00", "$84.00", "$140.00", "$1,680.00/yr"],
+          ["Frame.io Pro (listed rate)", "Per member", "$0 (Free <=2) / $15", "$45.00", "$75.00", "$900.00/yr"],
+          ["Frame.io Team (listed rate)", "Per member", "$25.00", "$75.00", "$125.00", "$1,500.00/yr"],
+          ["HoneyBook Premium (annual)", "Flat, unlimited team", "$83.00", "$83.00", "$83.00", "$996.00/yr"],
+          ["Studio Ninja Pro (monthly listed)", "Flat, 3 users incl.", "$27.00", "$27.00", "Verify extra seats", "$324.00/yr (3 users)"],
+          ["Moxie Teams (annual)", "Flat tier ($385/yr)", "$32.00 ($385/yr)", "$32.00 (confirm seats)", "$32.00 (confirm seats)", "$385.00/yr"],
+          ["17hats All-Features (annual)", "Flat single plan", "$50.00", "Confirm extra users", "Confirm extra users", "$600.00/yr (base plan)"]
+        ]
+      }
+    },
+    {
+      "heading": "Device Limits, Built-In Storage, and Add-On Fees",
+      "paragraphs": [
+        "Even flat-rate CRMs contain secondary meters that push studios into higher brackets. Four non-seat pricing levers appear repeatedly in our 2026 verified rate cards: synced-device counts, active job or shoot limits, gallery storage allowances, and optional brand or security add-ons.",
+        "Light Blue Software is the clearest example of device-count billing. Instead of charging per named employee, it prices USD monthly plans at up to 10 synced devices for $47.50/mo ($570/yr), 15 synced devices for $62.50/mo ($750/yr), and 20 synced devices for $77.50/mo ($930/yr). Notice the flat $15/mo jump per 5 additional devices ($3/mo per extra slot). A solo photographer who works across a desktop, laptop, tablet, and phone stays comfortably inside 10 devices, whereas a multi-desk studio with shared iPads and edit workstations can cross 10 or 15 devices faster than headcount alone suggests.",
+        "Add-on fees also reshape total cost of ownership on Plutio and Session. Plutio lists Core at $19/mo, Pro at $49/mo, and Max at $199/mo, with optional white-label branding for +$9/mo and SSO for +$5/mo. Enabling both add-ons lifts Core from $19/mo to $33/mo (+$168/yr, a 73.7% increase on Core). Session charges $19/mo billed monthly with unlimited bookings and 3 GB of gallery storage; once you outgrow 3 GB, extra storage add-ons start at $7/mo, pushing your floor bill to at least $26/mo ($312/yr). Sprout Studio avoids small-storage surprises on mid tiers by bundling 50 GB (Lite $19/mo, 10 shoots), 100 GB (Basic $36/mo, 20 shoots), 200 GB (Pro $51/mo, unlimited shoots), and unlimited storage (Unlimited $69/mo)."
+      ],
+      "table": {
+        "headers": ["Pricing Lever", "Affected Platform(s)", "Verified Thresholds & Rates", "Budget Impact"],
+        "rows": [
+          ["Synced devices", "Light Blue Software", "10 dev $47.50/mo; 15 dev $62.50/mo; 20 dev $77.50/mo", "+$15/mo (+$180/yr) per 5 devices"],
+          ["Active jobs / shoots", "Studio Ninja, Sprout Studio", "Studio Ninja Starter: 5 active jobs; Sprout Lite: 10 shoots, Basic: 20 shoots", "Forces upgrade during peak season"],
+          ["Included gallery storage", "Sprout Studio, Session, Frame.io", "Sprout: 50/100/200 GB/Unlimited; Session: 3 GB (+$7/mo min); Frame.io Free: 2 GB", "Session base + storage starts at $26/mo"],
+          ["Calendars & lead forms", "Acuity, HoneyBook", "Acuity Starter: 1 calendar ($16 ann); HoneyBook Starter: 2 lead forms ($30 ann)", "Blocks multi-brand or multi-associate booking"],
+          ["White-label & SSO", "Plutio", "White-label +$9/mo; SSO +$5/mo", "+$14/mo (+$168/yr) combined"],
+          ["Workflows, QuickBooks, Zapier", "HoneyBook, Dubsado", "HoneyBook Essentials ($38 ann) adds scheduler & QuickBooks; Dubsado Premier ($525/yr) adds scheduling, workflows, public proposals, Zapier", "+$8/mo ann on HoneyBook; +$190/yr on Dubsado"]
+        ]
+      }
+    },
+    {
+      "heading": "Annual, Biennial, and Monthly Billing Trade-Offs",
+      "paragraphs": [
+        "Prepaying annually or every two years yields substantial discounts, especially on HoneyBook Essentials and Premium, Bonsai, and 17hats. HoneyBook Essentials drops from $59/mo monthly ($708/yr) to $38/mo annual ($456/yr), saving $252/yr (35.6%). HoneyBook Premium saves $552/yr (35.7%) on annual billing ($996/yr vs $1,548/yr). Dubsado trims just over 20% on both Starter ($335/yr vs $420/yr) and Premier ($525/yr vs $660/yr). Studio Ninja states annual billing saves 17% off listed monthly USD prices ($16, $27, and $40/mo).",
+        "Two vendors push multi-year lock-in. 17hats offers one all-features plan at $60/mo monthly ($720/yr), $600/yr annual ($50/mo), or $800 every two years ($33.33/mo equivalent)—saving $400 versus two annual renewals and $640 versus 24 monthly payments. Indy offers a $0 free tier with unlimited basic tools, while its Pro Bundle is $12.50/mo billed $300 every two years. Two-year prepay makes sense only after finishing a trial (17hats offers a 7-day free trial) or living inside Indy Free until your invoicing, contract, and client habits are proven."
+      ],
+      "table": {
+        "headers": ["Platform & Plan", "Annual / Biennial Total", "12 Months at Monthly Rate", "Savings vs Monthly", "Discount %"],
+        "rows": [
+          ["HoneyBook Starter", "$360.00/yr ($30/mo)", "$432.00/yr ($36/mo)", "$72.00/yr", "16.7%"],
+          ["HoneyBook Essentials", "$456.00/yr ($38/mo)", "$708.00/yr ($59/mo)", "$252.00/yr", "35.6%"],
+          ["HoneyBook Premium", "$996.00/yr ($83/mo)", "$1,548.00/yr ($129/mo)", "$552.00/yr", "35.7%"],
+          ["Dubsado Starter", "$335.00/yr ($27.92/mo)", "$420.00/yr ($35/mo)", "$85.00/yr", "20.2%"],
+          ["Dubsado Premier", "$525.00/yr ($43.75/mo)", "$660.00/yr ($55/mo)", "$135.00/yr", "20.5%"],
+          ["17hats (1 yr vs monthly)", "$600.00/yr ($50/mo)", "$720.00/yr ($60/mo)", "$120.00/yr", "16.7%"],
+          ["17hats (2-yr prepay)", "$800.00 / 2 yrs ($33.33/mo)", "$1,440.00 / 2 yrs ($60/mo)", "$640.00 / 2 yrs", "44.4%"],
+          ["Indy Pro Bundle (2-yr prepay)", "$300.00 / 2 yrs ($12.50/mo)", "No monthly rate listed", "Multi-year only", "Verify on site"],
+          ["Moxie Starter", "$120.00/yr ($10/mo)", "$144.00/yr ($12/mo)", "$24.00/yr", "16.7%"],
+          ["Moxie Pro", "$240.00/yr ($20/mo)", "$300.00/yr ($25/mo)", "$60.00/yr", "20.0%"],
+          ["Moxie Teams", "$385.00/yr ($32/mo listed)", "$480.00/yr ($40/mo)", "$95.00/yr", "19.8%"],
+          ["Bonsai Basic (per user)", "$108.00/yr ($9/mo)", "$180.00/yr ($15/mo)", "$72.00/yr", "40.0%"],
+          ["Bonsai Essentials (per user)", "$228.00/yr ($19/mo)", "$300.00/yr ($25/mo)", "$72.00/yr", "24.0%"],
+          ["Bonsai Premium (per user)", "$348.00/yr ($29/mo)", "$468.00/yr ($39/mo)", "$120.00/yr", "25.6%"],
+          ["Bonsai Elite (per user)", "$588.00/yr ($49/mo)", "$708.00/yr ($59/mo)", "$120.00/yr", "16.9%"],
+          ["Acuity Starter (1 calendar)", "$192.00/yr ($16/mo)", "$240.00/yr ($20/mo)", "$48.00/yr", "20.0%"],
+          ["Acuity Standard", "$324.00/yr ($27/mo)", "$408.00/yr ($34/mo)", "$84.00/yr", "20.6%"],
+          ["Acuity Premium", "$660.00/yr ($55/mo)", "$828.00/yr ($69/mo)", "$168.00/yr", "20.3%"]
+        ]
+      }
+    },
+    {
+      "heading": "Built-In Gallery CRMs vs Modular Stacks: Selection Framework",
+      "paragraphs": [
+        "Your biggest strategic choice is whether to buy an all-in-one CRM with built-in client galleries—like Sprout Studio or Session—or pair a dedicated CRM with a standalone gallery from our companion gallery guide (Pixieset, Pic-Time, CloudSpot, SmugMug, Instaproofs, or Pixpa). All-in-one bills cut admin friction and duplicate client records, whereas modular stacks let you swap gallery vendors without rewriting contracts or booking templates.",
+        "Price comparisons between both approaches are surprisingly close. For example, combining Studio Ninja Pro ($27/mo listed monthly, 3 users, unlimited jobs) with Pixieset Plus ($16/mo annual, 100 GB) totals $43/mo ($516/yr)—less than Sprout Studio Pro at $51/mo ($612/yr), though Sprout Studio Pro includes 200 GB of storage and keeps galleries under one login. Pairing Moxie Pro ($20/mo annual) with Pic-Time Pro ($21/mo annual, 100 GB) totals $41/mo ($492/yr). Pairing Dubsado Starter ($27.92/mo equivalent annual) with CloudSpot Lite ($17/mo, 100 GB, 0% fee) totals $44.92/mo ($539/yr). Higher-budget studios choosing HoneyBook Essentials ($38/mo ann, scheduler & QuickBooks) plus SmugMug Portfolio ($23.50/mo ann) spend $61.50/mo ($738/yr)."
+      ],
+      "bullets": [
+        "Zero-dollar starter stack: Cal.com Free ($0 individual scheduling) + Indy Free ($0 unlimited basic freelance tools) + Pixieset Free ($0, 3 GB, 15% store fee) or Pic-Time Free ($0, 10 GB). Upgrade individual pieces only when booking volume or store commissions justify it.",
+        "Mini-session and portrait shooters: Session ($19/mo unlimited bookings + 3 GB, extra storage from $7/mo) or Acuity Starter ($16/mo ann, 1 calendar) paired with Instaproofs Starter ($49/yr, 15 GB, 0% fee).",
+        "Solo wedding photographers automating proposals and workflows: Dubsado Premier ($525/yr with scheduling, workflows, public proposals, and Zapier), HoneyBook Essentials ($456/yr with scheduler and QuickBooks), or Sprout Studio Pro ($51/mo if you want 200 GB of gallery storage built in).",
+        "Multi-shooter studios (3 to 5+ people): Studio Ninja Pro ($27/mo listed, 3 users, unlimited jobs) or Master ($40/mo listed, 3 brands), HoneyBook Premium ($83/mo ann, unlimited team), or Light Blue Software ($47.50 to $77.50/mo by synced devices). Avoid linear per-user pricing unless you truly need specialized seat features.",
+        "Hybrid photo-and-video production teams: factor Frame.io seats ($0 for 2 members/2 GB, $15/member/mo Pro, $25/member/mo Team) alongside your core CRM because standard photo galleries rarely cover frame-accurate video review.",
+        "Legal and compliance reminder: templates, contracts, and invoices inside any CRM do not replace attorney-reviewed model releases, copyright agreements, or local sales-tax filings. Review every document with a qualified professional in your jurisdiction."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does a flat-tier CRM beat per-user tools like Bonsai, Cal.com, or Frame.io?",
+      "a": "For solo shooters, per-user entry plans are often cheaper—Cal.com Free is $0 forever and Bonsai Basic is $9/user/mo billed annually. Once you reach 3 to 5 team members, flat tiers pull ahead quickly: HoneyBook Premium ($83/mo ann, unlimited team) costs $62/mo less than 5 users on Bonsai Premium ($145/mo ann) and $162/mo less than 5 users on Bonsai Elite ($245/mo ann)."
+    },
+    {
+      "q": "How does Light Blue Software's device-based pricing affect solo vs studio budgets?",
+      "a": "Light Blue Software bills by synced devices instead of named users: $47.50/mo for up to 10 devices, $62.50/mo for 15 devices, and $77.50/mo for 20 devices. Every extra 5 synced devices adds $15/mo ($180/yr). A solo shooter with 3 to 4 devices fits under the 10-device floor easily, while a studio with shared office computers and field tablets should count devices before choosing a tier."
+    },
+    {
+      "q": "Is Sprout Studio cheaper than pairing a standalone CRM with a gallery?",
+      "a": "It depends on storage and workflow preferences. Sprout Studio Pro costs $51/mo ($612/yr) with unlimited shoots and 200 GB of built-in gallery storage. By contrast, Studio Ninja Pro ($27/mo listed monthly, 3 users) plus Pixieset Plus ($16/mo ann, 100 GB) costs $43/mo ($516/yr)—saving $8/mo while offering half the storage and two separate logins."
+    },
+    {
+      "q": "Are 2-year prepay plans like 17hats ($800) and Indy ($300) worth the upfront cash?",
+      "a": "On paper, 17hats' $800 biennial plan ($33.33/mo equivalent) saves $400 versus two annual renewals ($1,200) and $640 versus 24 monthly payments ($1,440). Indy's Pro Bundle locks in $12.50/mo via a $300 charge every two years. Only commit upfront after verifying workflow fit via 17hats' 7-day free trial or Indy's $0 free plan."
+    },
+    {
+      "q": "What add-on fees are easiest to miss in studio CRM pricing?",
+      "a": "Three verified add-ons catch studios off guard: Plutio adds +$9/mo for white-label branding and +$5/mo for SSO (+$14/mo, or +$168/yr combined); Session charges from $7/mo for gallery storage beyond its included 3 GB; and multi-brand studios using Studio Ninja must move up to Master ($40/mo listed for 3 brands) instead of Starter ($16/mo) or Pro ($27/mo)."
+    },
+    {
+      "q": "What does HoneyBook Essentials add over HoneyBook Starter?",
+      "a": "HoneyBook Starter ($30/mo annual, $36/mo monthly) limits you to 2 lead forms. HoneyBook Essentials ($38/mo annual, $59/mo monthly) adds the scheduler and QuickBooks integration—costing only $8/mo more on annual billing (or $23/mo more on monthly billing)."
+    },
+    {
+      "q": "Which verified CRM and booking tools can create a $0 starter stack in 2026?",
+      "a": "Pair Cal.com Free ($0 forever for individual scheduling) with Indy Free ($0 unlimited basic freelance tools), and add Frame.io Free ($0, 2 members, 2 GB) if you deliver video proofs. Note that free tiers carry real ceilings—Cal.com charges $12/user/mo yearly for Teams, Indy Pro requires a 2-year $300 prepay, and Frame.io Free caps storage at 2 GB."
+    }
+  ],
+  "sources": [
+    { "label": "HoneyBook Pricing", "url": "https://www.honeybook.com/pricing" },
+    { "label": "Dubsado Pricing", "url": "https://www.dubsado.com/pricing" },
+    { "label": "Studio Ninja Pricing", "url": "https://www.studioninja.co/pricing/" },
+    { "label": "Sprout Studio Pricing", "url": "https://getsproutstudio.com/pricing/" },
+    { "label": "17hats Pricing", "url": "https://www.17hats.com/pricing" },
+    { "label": "Light Blue Software Pricing", "url": "https://www.lightbluesoftware.com/pricing/" },
+    { "label": "Indy Pricing", "url": "https://weareindy.com/pricing" },
+    { "label": "Moxie Pricing", "url": "https://www.withmoxie.com/pricing" },
+    { "label": "Bonsai Pricing", "url": "https://www.hellobonsai.com/pricing" },
+    { "label": "Plutio Pricing", "url": "https://www.plutio.com/pricing" },
+    { "label": "Cal.com Pricing", "url": "https://cal.com/pricing" },
+    { "label": "Session Pricing", "url": "https://usesession.com/pricing" },
+    { "label": "Acuity Scheduling Pricing", "url": "https://acuityscheduling.com/pricing" },
+    { "label": "Frame.io Pricing", "url": "https://frame.io/pricing" }
+  ]
+}

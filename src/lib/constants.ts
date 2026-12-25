@@ -1,0 +1,11 @@
+export const PRODUCT_ID = "lens-fantail-dir";
+export const BRAND_NAME = "LensFantail";
+export const BRAND_MONOGRAM = "LF";
+export const PROD_HOST = "lensfantail.windseed.app";
+export const PROD_ORIGIN = `https://${PROD_HOST}`;
+export const WINDSEED_ORIGIN = "https://windseed.app";
+export const VERIFIED_DATE = "2026-12-25";
+export const PRO_PRICE_USD = 12;
+export const FEATURED_PRICE_USD = 29;
+export const DEFAULT_STORAGE_GB = 1000;
+export const DEFAULT_GALLERIES = 15;

@@ -1,0 +1,158 @@
+{
+  "slug": "client-photo-gallery-pricing-2026",
+  "title": "2026 Client Photo Gallery Pricing & Commission Guide",
+  "subtitle": "Compare Pixieset, Pic-Time, CloudSpot, SmugMug, Instaproofs, and Pixpa across free tiers, storage caps, store commissions, RAW add-ons, multi-brand fees, and billing discounts.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; NOT copyright or model-release legal advice, sales-tax filing advice, drone/FAA compliance certification, or cloud-backup SLA guarantees. Always verify current checkout totals, store commission rules, payment-processor charges, and storage terms directly on each vendor's official pricing page before purchasing.",
+  "sections": [
+    {
+      "heading": "Catalog Scope and Benchmark Exclusions",
+      "paragraphs": [
+        "This guide analyzes six verified client photo gallery platforms inside the LensFantail 2026 pricing directory: Pixieset, Pic-Time, CloudSpot, SmugMug, Instaproofs, and Pixpa. All figures reflect our verified USD rate-card snapshot dated 2026-12-25, collected directly from vendor pricing pages.",
+        "Across the full LensFantail catalog, there are 172 verified platforms spanning five categories: 32 in client galleries, 31 in studio CRM, 36 in portfolio and print, 37 in AI culling and editing, and 36 in DAM and self-hosted tools. Forty-six platforms carry modeled pricing or license data: 23 commercial USD rate cards, 8 freemium USD rate cards, and 15 active open-source repositories with clean SPDX licenses totaling 272,308 GitHub stars. The remaining 126 catalog entries are quote-based or non-standard pricing platforms.",
+        "Side note on benchmarked vendors outside the catalog: ShootProof (shootproof.com), Zenfolio (zenfolio.com), and Bloom (bloom.io) were reviewed solely for pricing UX benchmarking—at reference rates of $0/$8.33/$16.67/$26.67/$50 per month for ShootProof, $0/$7/$11.50/$20 per month for Zenfolio, and $10/$20/$38 per month promotional pricing for Bloom. Those three vendors, along with Pass Gallery, Lightfolio, and Aftershoot, are NOT included in the 172 LensFantail directory cards because automated live preview capture was blocked or incomplete during verification."
+      ],
+      "bullets": [
+        "Six featured catalog platforms with verified USD rate cards: Pixieset, Pic-Time, CloudSpot, SmugMug, Instaproofs, and Pixpa.",
+        "Two additional storage references from our catalog provide RAW and cold-storage context: Backblaze B2 ($6.95/TB/mo) and Wasabi (starting at $7.99/TB/mo), plus Picflow's 1 TB gallery storage add-on ($24/mo).",
+        "Where a vendor does not list a specific storage ceiling, monthly billing price, or store commission rate in our extracted snapshot, this guide marks it as unverified rather than guessing."
+      ]
+    },
+    {
+      "heading": "Side-by-Side 2026 Gallery Rate Cards",
+      "paragraphs": [
+        "Headline entry prices tell only part of the cost story. Four of the six verified gallery platforms offer a $0 free tier, yet their usable storage limits range from 3 GB to 10 GB and their free-tier store commissions run from 12% to 15%. Meanwhile, SmugMug and Pixpa start on paid plans with no free tier listed in our snapshot.",
+        "The table below compares verified entry tiers, mid-tier jumps, top listed tiers, storage limits, and commission rules across all six platforms. All dollar figures are USD per month unless labeled as yearly totals."
+      ],
+      "table": {
+        "headers": ["Platform", "Model", "Free Tier", "Entry Paid Tier", "Mid / Upper Tiers", "Verified Commission & Add-Ons"],
+        "rows": [
+          ["Pixieset", "Freemium, flat tier", "$0 (3 GB, 15% store fee)", "Basic: $8/mo ann ($10/mo monthly, 10 GB)", "Plus: $16/$20 (100 GB); Pro: $24/$30 (1 TB); Ultimate: $40/$50 (cap unlisted)", "0% fee verified on Basic; free tier charges 15%"],
+          ["Pic-Time", "Freemium, flat tier", "$0 (10 GB)", "Beginner: $7/mo ann ($8/mo monthly, 20 GB)", "Pro: $21/$25 (100 GB); Advanced: $42/$50 (unlimited T&C)", "Multi-brand add-on +$6/mo; commission % unlisted in snapshot"],
+          ["CloudSpot", "Freemium, flat tier", "$0 (5 GB, 15% fee)", "Entry: $7/mo reg (promo $3/mo first 3 mo, 15 GB)", "Lite: $17/mo (100 GB); Pro: $34/mo (500 GB); Unlimited: $50/mo", "Entry keeps 15% fee; Lite gives 0% fee"],
+          ["SmugMug", "Commercial, flat tier", "None listed", "Direct: $20/mo annual billing shown", "Portfolio: $23.50/mo; Pro: $37/mo (unlimited photo storage)", "RAW add-on: $10/mo for 1 TB, then $6/mo per extra TB"],
+          ["Instaproofs", "Freemium, flat tier", "$0 (3 GB, 12% fee)", "Starter: $49/yr ($4.08/mo) or $4.95/mo (15 GB)", "Creative: $199/yr ($19.95/mo); Pro: $299/yr ($29.95/mo); Studio: $499/yr ($49.95/mo)", "Free tier charges 12% fee; Starter is 0% fee"],
+          ["Pixpa", "Commercial, flat tier", "None listed", "Basic: $5.40/mo yearly ($9/mo monthly, 40% off ann)", "Creator: $9/mo yearly ($15/mo monthly) with portfolio & galleries", "0%-commission store verified on Creator"]
+        ]
+      }
+    },
+    {
+      "heading": "Free Tiers and Commission Break-Even Math",
+      "paragraphs": [
+        "Free gallery tiers are practical for testing upload speed and client proofing workflows, but percentage commissions erode print and digital-download profit quickly once sales begin. Note that platform commissions sit separately from any card or payment-processor fees your payment provider charges, so treat these percentages as software fees only.",
+        "CloudSpot exposes a subtle pricing trap that trips up budget-conscious photographers. Moving from CloudSpot Free ($0, 5 GB, 15% fee) to CloudSpot Entry ($7/mo regular, 15 GB, 15% fee—with a $3/mo promo for the first three months) expands storage by 10 GB but does NOT remove the 15% store commission. Only stepping up to Lite ($17/mo, 100 GB) drops the verified commission to 0%.",
+        "By contrast, Pixieset and Instaproofs eliminate their store commission on the very first paid tier. On Pixieset, Basic costs $8/mo billed annually ($10/mo monthly) with 0% fee instead of Free's 15%. On Instaproofs, Starter costs $49/yr ($4.08/mo equivalent) or $4.95/mo billed monthly with 0% fee instead of Free's 12%. The break-even table below shows the exact monthly storefront sales volume where the saved commission equals the subscription upgrade cost."
+      ],
+      "table": {
+        "headers": ["Upgrade Path", "Monthly Cost Increase", "Fee Reduction", "Break-Even Monthly Sales", "Storage Gained"],
+        "rows": [
+          ["Instaproofs Free to Starter (annual)", "$4.08/mo ($49/yr)", "12% to 0% (12 pts)", "$34.03/mo ($408.33/yr)", "3 GB to 15 GB (+12 GB)"],
+          ["Instaproofs Free to Starter (monthly)", "$4.95/mo", "12% to 0% (12 pts)", "$41.25/mo", "3 GB to 15 GB (+12 GB)"],
+          ["Pixieset Free to Basic (annual)", "$8.00/mo ($96/yr)", "15% to 0% (15 pts)", "$53.33/mo ($640.00/yr)", "3 GB to 10 GB (+7 GB)"],
+          ["Pixieset Free to Basic (monthly)", "$10.00/mo", "15% to 0% (15 pts)", "$66.67/mo", "3 GB to 10 GB (+7 GB)"],
+          ["CloudSpot Entry reg to Lite", "$10.00/mo ($7 to $17)", "15% to 0% (15 pts)", "$66.67/mo", "15 GB to 100 GB (+85 GB)"],
+          ["CloudSpot Free to Lite", "$17.00/mo", "15% to 0% (15 pts)", "$113.33/mo", "5 GB to 100 GB (+95 GB)"]
+        ]
+      }
+    },
+    {
+      "heading": "Storage Caps, RAW Add-Ons, and Cloud Storage Context",
+      "paragraphs": [
+        "Most photographers outgrow entry storage faster than expected when delivering full-resolution JPEG galleries from weddings, sports tournaments, or commercial shoots. At the 100 GB milestone, three platforms publish clear verified rates: Pixieset Plus costs $16/mo annual ($20/mo monthly), CloudSpot Lite costs $17/mo, and Pic-Time Pro costs $21/mo annual ($25/mo monthly). Beyond 100 GB, pricing structures diverge sharply.",
+        "Pixieset jumps directly from 100 GB on Plus to 1 TB on Pro for $24/mo annual ($30/mo monthly)—just $8/mo more on annual billing for ten times the capacity. CloudSpot inserts a 500 GB Pro tier at $34/mo and an Unlimited tier at $50/mo. Pic-Time moves from 100 GB on Pro to Advanced at $42/mo annual ($50/mo monthly) with unlimited storage subject to terms and conditions. SmugMug Pro includes unlimited photo storage for $37/mo on annual billing, making it straightforward for studios that keep historical JPEG galleries live indefinitely.",
+        "RAW files change the storage equation entirely because a single wedding can generate tens of gigabytes of originals before export. Among the six gallery vendors, SmugMug is the only one in our verified snapshot with an explicit RAW storage add-on: $10/mo for 1 TB, then $6/mo for each additional TB. For perspective inside the LensFantail catalog, Picflow—a quote-tier gallery platform whose base plans live on picflow.com/pricing—lists a 1 TB storage add-on at $24/mo, while raw object-storage providers Backblaze B2 and Wasabi charge $6.95/TB/mo (with free egress up to 3x stored capacity) and starting at $7.99/TB/mo (zero egress fees and zero API request charges), respectively.",
+        "Those numbers reveal an interesting crossover point. At 1 TB, Backblaze B2 ($6.95/mo) and Wasabi ($7.99/mo) cost less than SmugMug's $10/mo RAW add-on. By 5 TB, SmugMug's incremental $6/TB/mo rate reaches $34/mo—slightly below Backblaze B2's $34.75/mo and Wasabi's $39.95/mo—though SmugMug's RAW add-on also requires a base SmugMug subscription ($20/mo, $23.50/mo, or $37/mo annual). Remember that neither a gallery platform nor a reference guide constitutes a backup SLA guarantee; keep separate local and off-site copies of client masters."
+      ],
+      "table": {
+        "headers": ["Capacity Tier", "SmugMug RAW Add-On Only", "SmugMug Direct + RAW", "Backblaze B2 (Object)", "Wasabi (Object)", "Picflow Add-On Ref"],
+        "rows": [
+          ["1 TB", "$10.00/mo ($120.00/yr)", "$30.00/mo ($360.00/yr)", "$6.95/mo ($83.40/yr)", "$7.99/mo ($95.88/yr)", "$24.00/mo ($288.00/yr)"],
+          ["2 TB", "$16.00/mo ($192.00/yr)", "$36.00/mo ($432.00/yr)", "$13.90/mo ($166.80/yr)", "$15.98/mo ($191.76/yr)", "Not listed above 1 TB"],
+          ["3 TB", "$22.00/mo ($264.00/yr)", "$42.00/mo ($504.00/yr)", "$20.85/mo ($250.20/yr)", "$23.97/mo ($287.64/yr)", "Not listed above 1 TB"],
+          ["5 TB", "$34.00/mo ($408.00/yr)", "$54.00/mo ($648.00/yr)", "$34.75/mo ($417.00/yr)", "$39.95/mo ($479.40/yr)", "Not listed above 1 TB"]
+        ]
+      }
+    },
+    {
+      "heading": "Annual vs Monthly Billing and Multi-Brand Fees",
+      "paragraphs": [
+        "Choosing annual billing saves anywhere from 12.5% to 40% across the four gallery vendors that publish both annual and monthly USD schedules in our snapshot. Pixpa offers the steepest annual discount at 40%: Basic drops from $9/mo to $5.40/mo yearly ($64.80/yr vs $108/yr), and Creator drops from $15/mo to $9/mo yearly ($108/yr vs $180/yr). Pixieset applies a uniform 20% discount across Basic, Plus, Pro, and Ultimate. Instaproofs saves roughly 16.8% to 17.5% on annual plans compared with twelve monthly payments, and Pic-Time saves 12.5% on Beginner and 16% on Pro and Advanced.",
+        "Monthly billing still makes financial sense for photographers with heavily seasonal schedules—such as holiday mini-session shooters or summer event freelancers—only if they can cleanly pause or downgrade without losing active client links or exceeding lower storage caps. For studios that leave galleries online for twelve months after delivery, annual billing is almost always cheaper.",
+        "Multi-brand fees are another recurring cost to verify early. In our snapshot, Pic-Time explicitly lists a multi-brand add-on at +$6/mo ($72/yr equivalent). That brings a Pic-Time Pro annual subscription from $21/mo ($252/yr) to $27/mo ($324/yr) when using the add-on, or Advanced annual from $42/mo ($504/yr) to $48/mo ($576/yr). Before committing, confirm on Pic-Time's pricing page whether that +$6/mo fee applies per additional brand or covers a fixed bundle, and check Pixieset, CloudSpot, SmugMug, Instaproofs, and Pixpa directly for their separate multi-brand rules."
+      ],
+      "table": {
+        "headers": ["Platform & Plan", "Annual Total (Monthly Equiv)", "12 Months at Monthly Rate", "Annual Dollar Savings", "Discount %"],
+        "rows": [
+          ["Pixieset Basic (10 GB)", "$96.00/yr ($8.00/mo)", "$120.00/yr ($10.00/mo)", "$24.00/yr", "20.0%"],
+          ["Pixieset Plus (100 GB)", "$192.00/yr ($16.00/mo)", "$240.00/yr ($20.00/mo)", "$48.00/yr", "20.0%"],
+          ["Pixieset Pro (1 TB)", "$288.00/yr ($24.00/mo)", "$360.00/yr ($30.00/mo)", "$72.00/yr", "20.0%"],
+          ["Pixieset Ultimate", "$480.00/yr ($40.00/mo)", "$600.00/yr ($50.00/mo)", "$120.00/yr", "20.0%"],
+          ["Pic-Time Beginner (20 GB)", "$84.00/yr ($7.00/mo)", "$96.00/yr ($8.00/mo)", "$12.00/yr", "12.5%"],
+          ["Pic-Time Pro (100 GB)", "$252.00/yr ($21.00/mo)", "$300.00/yr ($25.00/mo)", "$48.00/yr", "16.0%"],
+          ["Pic-Time Advanced (unlimited T&C)", "$504.00/yr ($42.00/mo)", "$600.00/yr ($50.00/mo)", "$96.00/yr", "16.0%"],
+          ["Instaproofs Starter (15 GB)", "$49.00/yr ($4.08/mo)", "$59.40/yr ($4.95/mo)", "$10.40/yr", "17.5%"],
+          ["Instaproofs Creative", "$199.00/yr ($16.58/mo)", "$239.40/yr ($19.95/mo)", "$40.40/yr", "16.9%"],
+          ["Instaproofs Pro", "$299.00/yr ($24.92/mo)", "$359.40/yr ($29.95/mo)", "$60.40/yr", "16.8%"],
+          ["Instaproofs Studio", "$499.00/yr ($41.58/mo)", "$599.40/yr ($49.95/mo)", "$100.40/yr", "16.8%"],
+          ["Pixpa Basic", "$64.80/yr ($5.40/mo)", "$108.00/yr ($9.00/mo)", "$43.20/yr", "40.0%"],
+          ["Pixpa Creator (0% store)", "$108.00/yr ($9.00/mo)", "$180.00/yr ($15.00/mo)", "$72.00/yr", "40.0%"]
+        ]
+      }
+    },
+    {
+      "heading": "Practical Selection Framework by Studio Profile",
+      "paragraphs": [
+        "No single gallery subscription wins across every photography business model. Instead of chasing the cheapest headline tier, match your studio's storage growth, print-sales volume, and branding requirements against the five scenarios below. Also check each vendor's checkout page for any unlisted details—such as Pixieset Ultimate storage limits, Pic-Time store commission terms, SmugMug monthly rates, and Instaproofs capacity caps above Starter."
+      ],
+      "bullets": [
+        "New photographers testing paid delivery with zero budget: Pic-Time Free offers the largest verified free storage ceiling at 10 GB, compared with 5 GB on CloudSpot Free (15% fee) and 3 GB on Pixieset Free (15% fee) and Instaproofs Free (12% fee).",
+        "Low-volume portrait and family shooters selling occasional downloads or prints: Instaproofs Starter ($49/yr, 15 GB, 0% fee) breaks even against its free tier at just $34.03/mo in sales, while Pixieset Basic ($8/mo ann, 10 GB, 0% fee) breaks even at $53.33/mo.",
+        "Solo creators who want portfolio site, client galleries, and a store in one subscription: Pixpa Creator ($9/mo yearly, $15/mo monthly) bundles a portfolio, galleries, and a verified 0%-commission store without stacking a separate website fee.",
+        "High-volume wedding and event studios needing 100 GB to 1 TB: Pixieset Pro delivers 1 TB for $24/mo annual ($30/mo monthly), outpacing CloudSpot Pro ($34/mo for 500 GB) on raw dollar-per-gigabyte math. Studios requiring unlimited storage under vendor terms can compare SmugMug Pro ($37/mo ann), Pic-Time Advanced ($42/mo ann, unlimited T&C), and CloudSpot Unlimited ($50/mo).",
+        "Multi-brand studios running weddings under one name and commercial work under another: factor in Pic-Time's verified +$6/mo multi-brand add-on early, and confirm whether rival vendors require separate paid accounts per brand.",
+        "Photographers storing multi-terabyte RAW libraries: SmugMug's RAW add-on ($10/mo first TB, $6/mo each extra TB) is convenient inside one account, especially above 5 TB, whereas standalone object storage like Backblaze B2 ($6.95/TB/mo) or Wasabi (from $7.99/TB/mo) avoids bundling gallery seat fees with archive storage."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do free client photo gallery plans charge a 12% or 15% store commission?",
+      "a": "Free plans on Pixieset (15% store fee, 3 GB), CloudSpot (15% fee, 5 GB), and Instaproofs (12% fee, 3 GB) recover hosting and commerce costs from actual transactions rather than monthly subscriptions. Once your monthly gallery sales cross $34.03 on Instaproofs Starter annual ($49/yr) or $53.33 on Pixieset Basic annual ($8/mo), upgrading to a 0%-fee plan pays for itself from saved commission alone."
+    },
+    {
+      "q": "Does CloudSpot's $7/mo Entry plan (or $3/mo promo) remove the 15% store fee?",
+      "a": "No. In our verified 2026 snapshot, CloudSpot Entry ($7/mo regular, promotional $3/mo for the first 3 months) increases storage from 5 GB to 15 GB but still carries the 15% store fee. You need to move to CloudSpot Lite ($17/mo, 100 GB) to reach 0% commission."
+    },
+    {
+      "q": "Why are ShootProof, Zenfolio, and Bloom not inside the 172 LensFantail directory cards?",
+      "a": "ShootProof, Zenfolio, and Bloom were benchmarked for pricing UX reference ($0/$8.33/$16.67/$26.67/$50/mo, $0/$7/$11.50/$20/mo, and $10/$20/$38/mo promo, respectively), but they were excluded from the 172 catalog cards solely because automated live preview capture was blocked or incomplete during verification. Pass Gallery, Lightfolio, and Aftershoot were skipped for the same verification reason."
+    },
+    {
+      "q": "Which verified gallery platform provides the most free storage?",
+      "a": "Pic-Time Free provides 10 GB at $0/mo, double CloudSpot Free (5 GB) and more than triple Pixieset Free (3 GB) and Instaproofs Free (3 GB). SmugMug and Pixpa do not list a free tier in our 2026 rate-card snapshot."
+    },
+    {
+      "q": "How does SmugMug's RAW add-on compare with Backblaze B2 and Wasabi?",
+      "a": "SmugMug charges $10/mo for the first TB of RAW storage and $6/mo for each additional TB, on top of a base SmugMug plan ($20/mo Direct, $23.50/mo Portfolio, or $37/mo Pro annual). At 1 TB, Backblaze B2 ($6.95/TB/mo with free egress up to 3x stored capacity) and Wasabi (starting at $7.99/TB/mo with zero egress or API charges) cost less. By 5 TB, SmugMug's add-on alone is $34/mo versus $34.75/mo on Backblaze B2 and $39.95/mo on Wasabi, though the SmugMug base plan still adds to your total bill."
+    },
+    {
+      "q": "What should I check before choosing an annual plan over monthly billing?",
+      "a": "Annual billing cuts 12.5% to 40% off listed monthly rates—Pixpa saves 40%, Pixieset saves 20%, Instaproofs saves 16.8% to 17.5%, and Pic-Time saves 12.5% to 16%. Before prepaying a full year, confirm whether your client galleries stay live year-round, verify unlisted storage caps on upper tiers (such as Pixieset Ultimate or Instaproofs Creative/Pro/Studio), and check live commission rules on the vendor's checkout page."
+    },
+    {
+      "q": "Can I treat a client gallery subscription as a formal cloud-backup guarantee?",
+      "a": "No. Client gallery plans are built for proofing, delivery, and storefront sales. This guide is an informational pricing reference only and does not constitute a cloud-backup SLA guarantee, copyright or model-release legal advice, or sales-tax filing advice. Always maintain independent local and off-site backups."
+    }
+  ],
+  "sources": [
+    { "label": "Pixieset Pricing", "url": "https://pixieset.com/pricing/" },
+    { "label": "Pic-Time Client Delivery Suite Pricing", "url": "https://www.pic-time.com/pricing/client-delivery-suite" },
+    { "label": "CloudSpot Pricing", "url": "https://cloudspot.io/pricing" },
+    { "label": "SmugMug Plans", "url": "https://www.smugmug.com/plans" },
+    { "label": "Instaproofs Pricing", "url": "https://www.instaproofs.com/pricing" },
+    { "label": "Pixpa Pricing", "url": "https://www.pixpa.com/pricing" },
+    { "label": "Picflow Pricing (1 TB Add-On Reference)", "url": "https://picflow.com/pricing" },
+    { "label": "Backblaze B2 Cloud Storage Pricing", "url": "https://www.backblaze.com/cloud-storage/pricing" },
+    { "label": "Wasabi Cloud Storage Pricing", "url": "https://wasabi.com/pricing" }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "slug": "open-source-photo-gallery-raw-and-dam-audit-2026",
+  "title": "2026 开源相册、RAW 修图与素材管理仓库许可证核查",
+  "subtitle": "全面核查 21 个摄影相关 GitHub 开源仓库的 SPDX 许可证、星标数与维护日期：含 172 目录内 15 个活跃且许可清晰的仓库（共 272,308 星标）、2 个仅因缺失图标 PNG 跳过的活跃仓库（7,447 星标）及 4 个排除仓库（59,829 星标）。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本页面仅作软件价格与开源许可证信息参考，不构成法律意见、版权或肖像授权法律意见、税务申报建议、无人机/FAA 合规认证，也不构成云备份服务等级承诺。文中关于各类 SPDX 许可证商业影响的说明仅为实用常识整理，不能替代执业律师审查。所有星标数、许可证标记、归档状态与最近推送日期均以 2026-12-25 GitHub 核实记录为准。",
+  "sections": [
+    {
+      "heading": "核查范围与目录入库规则",
+      "paragraphs": [
+        "不少摄影工作室和软件开发团队希望借助开源相册、RAW 修图软件和图片代理服务，降低长期 SaaS 订阅支出，或者把图片处理能力直接放进客户交付系统里。但如果只盯着 GitHub 星标数量选型，很容易踩中两个坑：一是误选已经停止维护、转为归档状态的历史镜像；二是忽略 GitHub 标为 NOASSERTION 的模糊许可证声明。",
+        "这份核查报告逐一梳理了 LensFantail 2026 目录评估过的全部 21 个摄影、RAW 处理、图片代理与自建素材管理仓库（合计 339,584 星标）。一个仓库要正式进入 172 个平台目录卡片，必须同时满足三项条件：处于活跃未归档状态（archived 为 false）、拥有清晰标准的 SPDX 许可证标识（非 NOASSERTION），以及成功获取到本地图标 PNG 与预览图。",
+        "按这三项规则筛选后，最终共有 15 个仓库全部过关并正式收录进 172 个平台目录，星标总和恰好为 272,308。另外有 2 个同样活跃、许可证完全清晰的仓库——photoview/photoview（6,584 星标，AGPL-3.0）和 thumbsup/thumbsup（863 星标，MIT）——仅仅因为自动采集时没能拉取到图标 PNG，才没有出现在目录卡片里。其余 4 个仓库（合计 59,829 星标）则因许可证标记模糊（NOASSERTION）或已经归档而被明确排除。"
+      ],
+      "bullets": [
+        "已入库活跃清晰 SPDX 仓库 15 个：合计 272,308 星标（素材管理与自建相册 8 个、AI 筛片与修图 5 个、作品集与冲印 2 个）。",
+        "仅因缺失图标 PNG 跳过的活跃清晰 SPDX 仓库 2 个：合计 7,447 星标。",
+        "明确排除的仓库 4 个：合计 59,829 星标（3 个标为 NOASSERTION，1 个已于 2019 年归档）。",
+        "这 15 个入库开源仓库与 23 个商业美元价目表、8 个免费增值美元价目表共同构成 172 个目录中的 46 个建模平台。"
+      ]
+    },
+    {
+      "heading": "已入库 15 个活跃且许可清晰仓库全表（共 272,308 星标）",
+      "paragraphs": [
+        "从分类分布看，自建相册与素材管理牢牢占据关注度主流。15 个入库仓库里有 8 个归在 dam-selfhosted 分类下，合计 191,002 星标，占已入库开源星标总数的 70.1%。其中 immich-app/immich 单个项目就占了 124,003 星标（占比 45.5%），排在其后的是 ente/ente（31,331 星标）和 mickael-kerjean/filestash（14,992 星标）。这三个头部自建项目全部采用 AGPL-3.0 许可证，并且在 2026-12-22 至 2026-12-25 之间均有代码推送。",
+        "AI 筛片与修图分类（ai-culling-editing）收录 5 个仓库，合计 63,945 星标（占比 23.5%），覆盖桌面端 RAW 冲洗工具（darktable-org/darktable、RawTherapee/RawTherapee）、图形编辑工具（GraphiteEditor/Graphite）、高性能图像处理库（libvips/libvips）与元数据读写工具（exiftool/exiftool）。作品集与冲印分类（portfolio-print）则包含 2 个图片代理项目：imgproxy/imgproxy（Apache-2.0，11,268 星标）与 h2non/imaginary（MIT，6,093 星标），合计 17,361 星标（占比 6.4%）。",
+        "整体更新频率很高：15 个仓库中有 12 个在 2026 年 12 月有新提交；RawTherapee 最近推送为 2026-11-29；Webreaper/Damselfly 为 2026-09-29；h2non/imaginary 为 2025-11-08，仍保持未归档状态。下表按星标数从高到低完整列出全部 15 个仓库。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库名称",
+          "目录标识与分类",
+          "星标数",
+          "SPDX 许可证",
+          "最近推送日期",
+          "状态"
+        ],
+        "rows": [
+          ["immich-app/immich", "immich-oss（dam-selfhosted）", "124,003", "AGPL-3.0", "2026-12-25", "活跃"],
+          ["ente/ente", "ente-oss（dam-selfhosted）", "31,331", "AGPL-3.0", "2026-12-25", "活跃"],
+          ["GraphiteEditor/Graphite", "graphite-oss（ai-culling-editing）", "28,372", "Apache-2.0", "2026-12-25", "活跃"],
+          ["mickael-kerjean/filestash", "filestash-oss（dam-selfhosted）", "14,992", "AGPL-3.0", "2026-12-22", "活跃"],
+          ["darktable-org/darktable", "darktable-oss（ai-culling-editing）", "13,828", "GPL-3.0", "2026-12-25", "活跃"],
+          ["libvips/libvips", "libvips-oss（ai-culling-editing）", "11,916", "LGPL-2.1", "2026-12-23", "活跃"],
+          ["imgproxy/imgproxy", "imgproxy-oss（portfolio-print）", "11,268", "Apache-2.0", "2026-12-25", "活跃"],
+          ["LibrePhotos/librephotos", "librephotos-oss（dam-selfhosted）", "8,253", "MIT", "2026-12-25", "活跃"],
+          ["h2non/imaginary", "imaginary-oss（portfolio-print）", "6,093", "MIT", "2025-11-08", "活跃"],
+          ["exiftool/exiftool", "exiftool-oss（ai-culling-editing）", "5,474", "GPL-3.0", "2026-12-24", "活跃"],
+          ["RawTherapee/RawTherapee", "rawtherapee-oss（ai-culling-editing）", "4,355", "GPL-3.0", "2026-11-29", "活跃"],
+          ["LycheeOrg/Lychee", "lychee-oss（dam-selfhosted）", "4,347", "MIT", "2026-12-25", "活跃"],
+          ["Piwigo/Piwigo", "piwigo-oss（dam-selfhosted）", "3,901", "GPL-2.0", "2026-12-24", "活跃"],
+          ["bpatrik/pigallery2", "pigallery2-oss（dam-selfhosted）", "2,372", "MIT", "2026-12-23", "活跃"],
+          ["Webreaper/Damselfly", "damselfly-oss（dam-selfhosted）", "1,803", "GPL-3.0", "2026-09-29", "活跃"]
+        ]
+      }
+    },
+    {
+      "heading": "15 个已入库仓库的 SPDX 许可证星标分布",
+      "paragraphs": [
+        "如果把 272,308 个星标按 SPDX 许可证重新汇总，能清楚看出不同类型项目的授权偏好。AGPL-3.0 只占 3 个仓库（Immich、Ente、Filestash），却拿走了 170,326 星标，占比高达 62.5%。宽松许可证（Apache-2.0 加 MIT）覆盖 6 个仓库，合计 60,705 星标，占比 22.3%，代表项目有 Graphite、imgproxy 和 LibrePhotos。",
+        "弱著佐权许可证 LGPL-2.1 仅有 1 个仓库（libvips，11,916 星标，占比 4.4%）；传统强著佐权许可证共有 5 个仓库，包括 4 个 GPL-3.0（25,460 星标，占比 9.3%）和 1 个 GPL-2.0（Piwigo，3,901 星标，占比 1.4%）。规律非常直观：桌面端 RAW 修图工具清一色采用 GPL-3.0，而面向网页缩略图裁剪的代理服务（imgproxy、imaginary）全部选用 Apache-2.0 或 MIT，方便商业网站直接集成。"
+      ],
+      "table": {
+        "headers": [
+          "许可证类别",
+          "SPDX 标识",
+          "仓库数量",
+          "星标合计",
+          "占 272,308 星标比例",
+          "代表项目"
+        ],
+        "rows": [
+          ["网络著佐权", "AGPL-3.0", "3", "170,326", "62.5%", "immich、ente、filestash"],
+          ["宽松许可", "Apache-2.0", "2", "39,640", "14.6%", "Graphite、imgproxy"],
+          ["强著佐权", "GPL-3.0", "4", "25,460", "9.3%", "darktable、exiftool、RawTherapee、Damselfly"],
+          ["宽松许可", "MIT", "4", "21,065", "7.7%", "librephotos、imaginary、Lychee、pigallery2"],
+          ["弱著佐权", "LGPL-2.1", "1", "11,916", "4.4%", "libvips"],
+          ["强著佐权", "GPL-2.0", "1", "3,901", "1.4%", "Piwigo"]
+        ]
+      }
+    },
+    {
+      "heading": "2 个仅因缺失图标 PNG 跳过的活跃清晰 SPDX 仓库",
+      "paragraphs": [
+        "严谨的目录整理有时会把完全合格的开源项目挡在卡片列表外，原因只是图片素材采集失败。在本次核查中，有 2 个未归档、拥有标准 SPDX 许可证并在 2026 年仍有更新的仓库，仅仅因为自动脚本没抓到本地图标 PNG 文件，才未进入 172 个目录卡片。",
+        "为了避免误导读者，这里单独列出它们的完整记录：photoview/photoview（6,584 星标，AGPL-3.0，2026-12-24 推送）是活跃的自建相册平台；thumbsup/thumbsup（863 星标，MIT，2026-02-28 推送）是轻量的静态网页相册生成器。两者合计 7,447 星标，均属于可正常评估的活跃开源项目。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库名称",
+          "星标数",
+          "SPDX 许可证",
+          "最近推送日期",
+          "是否归档",
+          "未列入 172 卡片的原因"
+        ],
+        "rows": [
+          [
+            "photoview/photoview",
+            "6,584",
+            "AGPL-3.0",
+            "2026-12-24",
+            "false",
+            "未抓取到图标 PNG（项目活跃、许可清晰）"
+          ],
+          [
+            "thumbsup/thumbsup",
+            "863",
+            "MIT",
+            "2026-02-28",
+            "false",
+            "未抓取到图标 PNG（项目活跃、许可清晰）"
+          ]
+        ]
+      },
+      "bullets": [
+        "这两个项目都没有触犯许可证或停更问题，未入库纯属缺少本地图片文件。",
+        "如果工作室认可 AGPL-3.0 自建模式或需要 MIT 静态相册生成器，依然可以直接前往 GitHub 评估。"
+      ]
+    },
+    {
+      "heading": "4 个被排除仓库：许可证模糊（NOASSERTION）与已归档项目",
+      "paragraphs": [
+        "另外有 4 个知名仓库（合计 59,829 星标）未通过活跃状态或清晰 SPDX 核查，因此被排除在 172 目录之外。其中 3 个仓库在 GitHub 上返回 NOASSERTION 标签，代表自动化工具无法把它归入单一标准开源许可证，可能是自定义协议、双重授权或混合组件声明。第 4 个仓库虽然许可证清晰写着 GPL-2.0，但该 GitHub 仓库已处于归档状态，最后一次代码推送停留在 2019-12-21。",
+        "这里要讲清一个关键区别：NOASSERTION 绝不等于项目停止维护、违法或不能用。像 photoprism/photoprism（40,570 星标，2026-12-25 推送）和 ImageMagick/ImageMagick（18,154 星标，2026-12-25 推送）在核查当天都有新代码提交，photostructure/photostructure-for-servers（292 星标）也在 2026-12-15 更新过。只不过碰到非标准或复合授权声明时，商业团队必须亲自通读仓库里的 LICENSE 原文，必要时找律师把关，而不能仅凭一个图标标签就放心商用。至于 KDE/digikam，这里核查的 GitHub 镜像（813 星标，GPL-2.0）早已归档且 2019 年后再无推送，所以不能把它当成活跃 GitHub 仓库列入统计。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库名称",
+          "星标数",
+          "GitHub 许可证标记",
+          "是否归档",
+          "最近推送日期",
+          "排除原因"
+        ],
+        "rows": [
+          [
+            "photoprism/photoprism",
+            "40,570",
+            "NOASSERTION",
+            "false",
+            "2026-12-25",
+            "许可证元数据模糊，需人工阅读原文"
+          ],
+          [
+            "ImageMagick/ImageMagick",
+            "18,154",
+            "NOASSERTION",
+            "false",
+            "2026-12-25",
+            "许可证元数据模糊，需人工阅读原文"
+          ],
+          [
+            "KDE/digikam",
+            "813",
+            "GPL-2.0",
+            "true",
+            "2019-12-21",
+            "GitHub 仓库已归档，最后更新停在 2019 年"
+          ],
+          [
+            "photostructure/photostructure-for-servers",
+            "292",
+            "NOASSERTION",
+            "false",
+            "2026-12-15",
+            "许可证元数据模糊，需人工阅读原文"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "商业使用怎么看许可证：MIT、Apache-2.0、LGPL-2.1 与 GPL、AGPL-3.0 对比",
+      "paragraphs": [
+        "特别提示：本节仅作信息参考与常识整理，不构成法律意见。不同开源许可证对商业摄影工作室和 SaaS 开发者的影响差异极大，关键取决于你是“只在内部自己运行”、还是“打包分发给客户”、或是“改完代码做成收费网页服务对外提供”。",
+        "宽松许可证包括 MIT（LibrePhotos、imaginary、Lychee、pigallery2、thumbsup）和 Apache-2.0（Graphite、imgproxy），通常允许商业内部使用、修改、分发，也允许集成到闭源商业产品里；常见义务只是保留版权和许可声明，Apache-2.0 还会要求标明修改内容并遵守相关专利条款。弱著佐权许可证 LGPL-2.1（libvips）通常允许被闭源程序动态调用，前提是保留替换该库的能力，且对 libvips 本身的修改仍按 LGPL-2.1 共享，因此它很适合放进商业图片处理后台。",
+        "强著佐权许可证 GPL-2.0（Piwigo）和 GPL-3.0（darktable、exiftool、RawTherapee、Damselfly）一般不会限制摄影师用它们给付费客户修图出片。它们的主要限制通常在“对外分发软件或修改版本”时触发：如果把修改后的软件或衍生软件打包发给外部用户，一般必须继续采用同款 GPL 许可并公开对应源代码。相比之下，仅在内部服务器上运行、不分发二进制文件的常见情形，通常不像 AGPL-3.0 那样容易触发源码公开。",
+        "网络著佐权许可证 AGPL-3.0（immich、ente、filestash、photoview）专门补上了“改完放到网上给别人用”的空子。如果你只是在工作室内部私密部署原版 Immich 或 Ente 来管理备份，一般不会要求你公开客户照片或业务资料。但如果开发者修改了 AGPL-3.0 代码，并把改过的网页服务开放给付费客户或公众访问（例如贴牌做成自己的商业相册平台），通常就必须向这些远程用户提供修改后版本的对应源代码，除非上游项目方另行授出商业授权。涉及产品发布或对外收费前，务必先咨询专业律师。"
+      ],
+      "table": {
+        "headers": [
+          "许可证分组",
+          "涉及仓库",
+          "工作室内部使用（原版）",
+          "嵌入闭源商业软件",
+          "修改后部署为对外网络服务"
+        ],
+        "rows": [
+          [
+            "宽松许可（MIT、Apache-2.0）",
+            "Graphite、imgproxy、LibrePhotos、imaginary、Lychee、pigallery2（含跳过项 thumbsup）",
+            "通常允许，保留许可声明",
+            "通常允许，保留声明（Apache-2.0 需标注修改）",
+            "一般不要求公开外围闭源业务代码"
+          ],
+          [
+            "弱著佐权（LGPL-2.1）",
+            "libvips",
+            "通常允许",
+            "通过动态调用且允许替换库时通常允许",
+            "对 libvips 本身的改动通常需沿用 LGPL-2.1"
+          ],
+          [
+            "强著佐权（GPL-2.0、GPL-3.0）",
+            "darktable、exiftool、RawTherapee、Damselfly、Piwigo",
+            "用于付费客户修图通常允许",
+            "对外分发修改或衍生软件时触发源码公开义务",
+            "主要绑定分发行为而非单纯网络访问，边界情形请核查"
+          ],
+          [
+            "网络著佐权（AGPL-3.0）",
+            "immich、ente、filestash（含跳过项 photoview）",
+            "内部私用通常允许，不涉及公开照片",
+            "未经商业双授权直接做闭源分支风险很高",
+            "修改并对外提供网络服务时通常触发公开对应源码"
+          ],
+          [
+            "NOASSERTION（已排除）",
+            "photoprism、ImageMagick、photostructure-for-servers",
+            "部署前先人工阅读 LICENSE 原文",
+            "切勿仅凭 GitHub 标签假设可宽松商用",
+            "商业托管前必须经过人工法务审查"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "自建开源软件与付费云存储怎么搭配最稳妥",
+      "paragraphs": [
+        "开源软件能帮你省下按人头或按相册计算的软件订阅费，但它并不会自动替你省掉硬盘、异地容灾、电费、监控和故障排查成本。对大多数工作室来说，更现实的做法是把活跃开源工具和低价通用云存储结合起来使用，例如在《2026 AI 筛片修图、作品集网站与云存储费用对比》里算过的 Backblaze B2（$6.95/TB/月）与 Wasabi（$7.99/TB/月）。",
+        "桌面端修图和元数据批处理方面，darktable（GPL-3.0，13,828 星标）、RawTherapee（GPL-3.0，4,355 星标）和 exiftool（GPL-3.0，5,474 星标）都很成熟，且 2026 年底依然有代码更新。面向自建客户相册网站的开发团队，可以把 imgproxy（Apache-2.0，11,268 星标）或 libvips（LGPL-2.1，11,916 星标）接到对象存储前面生成快速缩略图，不用担心牵动商业订单系统的源码许可。",
+        "内部素材检索与备份浏览方面，immich（AGPL-3.0，124,003 星标）、ente（AGPL-3.0，31,331 星标）、Lychee（MIT，4,347 星标）、Piwigo（GPL-2.0，3,901 星标）和 pigallery2（MIT，2,372 星标）各有所长，从智能人脸检索到轻量文件夹浏览都能覆盖。正式把重要客户原片放进去之前，一定先核实项目的更新频率、导出备份方式以及许可证要求。"
+      ],
+      "bullets": [
+        "务必把异地加密云备份（例如 Backblaze B2 或 Wasabi）与自建相册容器分开存放——开源软件本身不提供数据持久性承诺。",
+        "选型时重点看最近推送日期：15 个入库仓库里有 12 个在 2026 年 12 月有提交，h2non/imaginary 最近推送停在 2025-11-08。",
+        "不要把 NOASSERTION 简单理解为“绝对不能用”，但在人工看完协议原文之前，也不应把它混进清晰 SPDX 列表一起商用对比。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么目录最终只收录 15 个开源仓库（272,308 星标），而不是 17 个或 21 个？",
+      "a": "LensFantail 对评估过的 21 个 GitHub 仓库（总计 339,584 星标）设置了三项筛选条件：未归档且活跃、拥有标准清晰的 SPDX 许可证（非 NOASSERTION）、以及成功获取本地图标 PNG。4 个仓库（59,829 星标）因许可证模糊或已归档被排除；另外 2 个活跃且许可清晰的仓库——photoview/photoview（6,584 星标）和 thumbsup/thumbsup（863 星标）——仅因未抓到图标 PNG 而未做成卡片。剩下 15 个仓库星标相加恰好为 272,308。"
+    },
+    {
+      "q": "婚礼或商业摄影师用 darktable、RawTherapee 或 exiftool 给付费客户修图有问题吗？",
+      "a": "本回答仅作信息参考，不构成法律意见。GPL-3.0 的著佐权要求通常只在你对外分发软件本身或其修改版本时触发，不会因为摄影师用它来冲洗并交付 JPG/TIFF 照片而受限。你交付的成片依然是你自己的摄影作品。"
+    },
+    {
+      "q": "在工作室内部部署 Immich 或 Ente（AGPL-3.0），会不会导致客户照片必须开源？",
+      "a": "仅作常识参考，不构成法律意见。AGPL-3.0 针对的是软件源代码，而不是你存进数据库里的客户照片。你在内部私下运行软件时，不会让照片变成开源内容；但如果你修改了 Immich 或 Ente 的源码，并把改后的服务放到网上给付费客户使用，通常就需要向远程用户提供这些代码修改的源代码。"
+    },
+    {
+      "q": "PhotoPrism 和 ImageMagick 在 2026-12-25 当天都还在更新，为什么被排除了？",
+      "a": "photoprism/photoprism（40,570 星标）和 ImageMagick/ImageMagick（18,154 星标）确实都是活跃、未归档的热门项目，但 GitHub 返回的许可证标记均为 NOASSERTION。为了不猜测自定义、双重或复合授权条款，本次核查将它们从“清晰 SPDX”目录层级中剔除，并提示用户在商用前人工阅读仓库内的 LICENSE 原文。"
+    },
+    {
+      "q": "表里把 KDE/digikam 标为已归档，是不是说明 digiKam 项目停更了？",
+      "a": "不是，本次核查不对 GitHub 以外的 digiKam 主线开发状态做任何判断。这里排除的只是 GitHub 上的 KDE/digikam 镜像仓库（813 星标，GPL-2.0），因为它明确标记为 archived: true，且最后一次推送停留在 2019-12-21。"
+    },
+    {
+      "q": "哪些开源仓库采用宽松许可证，更适合嵌入商业摄影 SaaS 产品？",
+      "a": "在 15 个已入库仓库里，有 6 个采用宽松许可证（合计 60,705 星标）：Apache-2.0 下的 GraphiteEditor/Graphite 与 imgproxy/imgproxy，以及 MIT 下的 LibrePhotos/librephotos、h2non/imaginary、LycheeOrg/Lychee 和 bpatrik/pigallery2。此外，因缺图标跳过的 thumbsup/thumbsup 也采用 MIT；libvips/libvips（LGPL-2.1）在动态调用且允许替换库时也常被商业后台采用。正式商用前仍请找律师确认。"
+    },
+    {
+      "q": "自建 Lychee、Piwigo 或 Immich 之后，还需要另外买付费云备份吗？",
+      "a": "非常需要。开源相册软件负责浏览、分类和检索，并不提供异地容灾或服务等级承诺。把自建相册搭配独立对象存储使用，例如 Backblaze B2（$6.95/TB/月，含 3 倍免费下行流量）或 Wasabi（$7.99/TB/月，零下载流量费与零接口请求费），才能避免硬盘损坏或误删毁掉客户原片。"
+    }
+  ],
+  "sources": [
+    { "label": "immich-app/immich（AGPL-3.0，124,003 星标）", "url": "https://github.com/immich-app/immich" },
+    { "label": "ente/ente（AGPL-3.0，31,331 星标）", "url": "https://github.com/ente/ente" },
+    { "label": "GraphiteEditor/Graphite（Apache-2.0，28,372 星标）", "url": "https://github.com/GraphiteEditor/Graphite" },
+    { "label": "mickael-kerjean/filestash（AGPL-3.0，14,992 星标）", "url": "https://github.com/mickael-kerjean/filestash" },
+    { "label": "darktable-org/darktable（GPL-3.0，13,828 星标）", "url": "https://github.com/darktable-org/darktable" },
+    { "label": "libvips/libvips（LGPL-2.1，11,916 星标）", "url": "https://github.com/libvips/libvips" },
+    { "label": "imgproxy/imgproxy（Apache-2.0，11,268 星标）", "url": "https://github.com/imgproxy/imgproxy" },
+    { "label": "LibrePhotos/librephotos（MIT，8,253 星标）", "url": "https://github.com/LibrePhotos/librephotos" },
+    { "label": "h2non/imaginary（MIT，6,093 星标）", "url": "https://github.com/h2non/imaginary" },
+    { "label": "exiftool/exiftool（GPL-3.0，5,474 星标）", "url": "https://github.com/exiftool/exiftool" },
+    { "label": "RawTherapee/RawTherapee（GPL-3.0，4,355 星标）", "url": "https://github.com/RawTherapee/RawTherapee" },
+    { "label": "LycheeOrg/Lychee（MIT，4,347 星标）", "url": "https://github.com/LycheeOrg/Lychee" },
+    { "label": "Piwigo/Piwigo（GPL-2.0，3,901 星标）", "url": "https://github.com/Piwigo/Piwigo" },
+    { "label": "bpatrik/pigallery2（MIT，2,372 星标）", "url": "https://github.com/bpatrik/pigallery2" },
+    { "label": "Webreaper/Damselfly（GPL-3.0，1,803 星标）", "url": "https://github.com/Webreaper/Damselfly" },
+    { "label": "photoview/photoview（缺图标跳过，AGPL-3.0，6,584 星标）", "url": "https://github.com/photoview/photoview" },
+    { "label": "thumbsup/thumbsup（缺图标跳过，MIT，863 星标）", "url": "https://github.com/thumbsup/thumbsup" },
+    { "label": "photoprism/photoprism（已排除，NOASSERTION，40,570 星标）", "url": "https://github.com/photoprism/photoprism" },
+    { "label": "ImageMagick/ImageMagick（已排除，NOASSERTION，18,154 星标）", "url": "https://github.com/ImageMagick/ImageMagick" },
+    { "label": "KDE/digikam（已排除，GPL-2.0，已归档，813 星标）", "url": "https://github.com/KDE/digikam" },
+    { "label": "photostructure/photostructure-for-servers（已排除，NOASSERTION，292 星标）", "url": "https://github.com/photostructure/photostructure-for-servers" }
+  ]
+}
