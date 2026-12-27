@@ -47,6 +47,10 @@
         {
           "pattern": "lensfantail.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "lensfantail-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
